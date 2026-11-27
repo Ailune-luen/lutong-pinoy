@@ -1,0 +1,172 @@
+@ ginisang-puso-ng-saging | Ginisang Puso ng Saging | Sauteed Banana Blossom | Gulay | 4 | https://panlasangpinoy.com/ginisang-puso-ng-saging/
+d: Puso ng saging na ginisa kasama ng baboy at sotanghon. Malasa at may sabaw.
+- puso_saging 500 | 1 puso ng saging, hiniwa nang manipis
+- baboy_kasim 225 | 1/4 kilong baboy, hiniwa nang manipis
+- sotanghon 55 | 1 maliit na tali ng sotanghon
+- sibuyas 110 | 1 sibuyas, hiniwa
+- bawang 15 | 3 butil ng bawang, tinadtad
+- suka 120 | 1/2 tasang suka (pambabad)
+- tubig 960 | 4 tasang tubig
+- pampalasa_cube 10 | 1 pirasong pampalasang cube
+- mantika 40 | 3 kutsarang mantika
+- patis 15 | patis at paminta, ayon sa panlasa
+> Ibabad ang hiniwang puso ng saging sa suka, tubig at asin nang 10 hanggang 20 minuto. Pigain para matanggal ang katas.
+> Ibabad ang sotanghon sa tubig nang 12 minuto, saka patuluin.
+> Igisa ang bawang at sibuyas sa mantika. Ilagay ang baboy at lutuin hanggang pumula.
+> Lagyan ng 1 tasang tubig, takpan at hayaang kumulo hanggang matuyo.
+> Ilagay ang puso ng saging at haluin nang 2 minuto. Ibuhos ang natitirang tubig at ang cube. Takpan at pakuluan hanggang mangalahati ang sabaw.
+> Ilagay ang sotanghon. Timplahan ng patis at paminta. Ihain kasama ng kanin.
+
+@ ginataang-puso-ng-saging | Ginataang Puso ng Saging | Banana Blossom in Coconut Milk | Gulay | 3 | https://panlasangpinoy.com/ginataang-puso-ng-saging/
+d: Puso ng saging na niluto sa gata, may giniling na baboy, hipon at sili.
+- puso_saging 200 | 1 1/2 tasang puso ng saging, hiniwa at nilinis
+- gata 240 | 1 tasang gata
+- tubig 120 | 1/2 tasang tubig
+- baboy_giniling 110 | 1/2 tasang giniling na baboy
+- hipon 100 | 8 pirasong hipon, binalatan
+- siling_labuyo 10 | 5 siling labuyo
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 20 | 4 butil ng bawang, tinadtad
+- suka 60 | 1/2 tasang suka
+- mantika 40 | 3 kutsarang mantika
+- patis 10 | patis at paminta, ayon sa panlasa
+> Ibabad ang hiniwang puso ng saging sa suka nang 15 minuto. Hugasan at pigain.
+> Igisa ang bawang, saka ang sibuyas. Ilagay ang giniling at lutuin hanggang pumula nang bahagya.
+> Ilagay ang puso ng saging at lutuin hanggang maluto.
+> Ibuhos ang gata at tubig. Ilagay ang sili. Takpan at pakuluan nang 7 hanggang 10 minuto. Dagdagan ng tubig kung kailangan.
+> Ilagay ang hipon at lutuin nang 2 minuto. Timplahan ng patis at paminta. Ihain.
+
+@ tokwa-at-kangkong-sa-oyster-sauce | Tokwa at Kangkong sa Oyster Sauce | Tofu and Water Spinach in Oyster Sauce | Gulay | 4 | https://panlasangpinoy.com/garlic-tokwa-and-kangkong-in-oyster-sauce/
+d: Piniritong tokwa at kangkong sa malapot na oyster sauce, binudburan ng piniritong bawang.
+- kangkong 300 | 1 tali ng kangkong
+- tokwa 340 | 1/3 kilong matigas na tokwa
+- bawang 40 | 1 ulo ng bawang, tinadtad
+- sibuyas 110 | 1 sibuyas, tinadtad
+- mantika 60 | mantika para sa pagprito (mga 4 na kutsara ang naiiwan sa pagkain)
+- oyster_sauce 55 | 3 kutsarang oyster sauce
+- toyo 16 | 1 kutsarang toyo
+- gawgaw 12 | 1 1/2 kutsarang gawgaw
+- tubig 120 | 1/2 tasang tubig
+> Iprito ang bawang sa mahinang apoy hanggang pumula. Salain. Itabi ang bawang at ang mantika.
+> Iprito ang tokwa hanggang pumula. Patuluin, palamigin at hiwain nang pa-kuwadrado.
+> Paghaluin ang oyster sauce, toyo, gawgaw at tubig.
+> Sa 3 kutsarang mantikang may bawang, igisa ang sibuyas. Ilagay ang tokwa at kangkong.
+> Ibuhos ang sarsa at hayaang kumulo hanggang lumapot.
+> Haluin ang kalahati ng piniritong bawang. Budburan ng natitirang bawang bago ihain.
+
+@ kangkong-at-giniling-sa-oyster-sauce | Kangkong at Giniling sa Oyster Sauce | Water Spinach with Ground Pork | Gulay | 4 | https://panlasangpinoy.com/kangkong-and-ground-pork-with-oyster-sauce-stir-fry/
+d: Kangkong na ginisa kasama ng giniling na baboy at oyster sauce. Mabilis at masarap.
+- kangkong 340 | 1/3 kilong kangkong
+- baboy_giniling 115 | 1/8 kilong giniling na baboy
+- oyster_sauce 55 | 3 kutsarang oyster sauce
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 40 | 1 ulo ng bawang, dinikdik
+- tubig 60 | 1/4 tasang tubig
+- mantika 45 | mantika (mga 3 kutsara ang naiiwan sa pagkain)
+- asin 2 | asin at paminta, ayon sa panlasa
+> Iprito ang bawang sa mahina hanggang katamtamang apoy hanggang pumula. Itabi ang bawang. Itira ang mantika.
+> Igisa ang sibuyas sa 3 kutsarang mantika. Ilagay ang giniling at lutuin hanggang pumula.
+> Ilagay ang oyster sauce at tubig. Hayaang kumulo hanggang matuyo ang tubig.
+> Ilagay muna ang tangkay ng kangkong at haluin nang 2 minuto. Isunod ang dahon at kaunting bawang. Lutuin nang 1 minuto.
+> Timplahan ng asin at paminta. Budburan ng natitirang bawang at ihain kasama ng kanin.
+
+@ ginisang-sigarilyas | Ginisang Sigarilyas | Sauteed Winged Beans | Gulay | 3 | https://panlasangpinoy.com/ginisang-sigarilyas-recipe/
+d: Sigarilyas na ginisa sa kamatis at kaunting baboy. Malutong at masustansya.
+- sigarilyas 225 | 1/4 kilong sigarilyas, hiniwa
+- baboy_kasim 55 | kaunting baboy (mga 55 gramo), hiniwa nang manipis
+- kamatis 100 | 1 kamatis, hiniwa
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 15 | 3 butil ng bawang, dinikdik
+- mantika 40 | 3 kutsarang mantika
+- paminta 1 | 1/4 kutsaritang paminta
+- tubig 120 | 1/2 tasang tubig
+- patis 10 | patis, ayon sa panlasa
+> Initin ang mantika. Igisa ang bawang, sibuyas at kamatis hanggang lumambot.
+> Ilagay ang baboy at lutuin hanggang pumula nang bahagya.
+> Ibuhos ang tubig. Takpan at hayaang kumulo hanggang matuyo.
+> Ilagay ang sigarilyas at haluin nang 3 minuto.
+> Timplahan ng patis at paminta. Ihain kasama ng kanin.
+
+@ ginataang-talong-may-malunggay-at-tokwa | Ginataang Talong na may Malunggay at Tokwa | Eggplant in Coconut Milk with Moringa and Tofu | Gulay | 3 | https://panlasangpinoy.com/ginataang-talong-with-malunggay-and-tofu/
+d: Talong, tokwa at malunggay na niluto sa gata. Walang karne pero busog.
+- talong 300 | 2 talong, hiniwa
+- gata 240 | 1 tasang gata
+- tubig 240 | 1 tasang tubig
+- tokwa 225 | 1/4 kilong matigas na tokwa, piniprito o niluto sa air fryer
+- malunggay 30 | 1 tasang dahon ng malunggay
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 20 | 4 butil ng bawang, tinadtad
+- mantika 40 | 3 kutsarang mantika
+- asin 3 | asin at paminta, ayon sa panlasa
+> Igisa ang bawang at sibuyas sa mainit na mantika hanggang lumambot.
+> Ibuhos ang gata at tubig. Takpan at pakuluan.
+> Ilagay ang talong at lutuin nang mga 8 minuto.
+> Ilagay ang tokwa at lutuin nang 3 minuto.
+> Ilagay ang malunggay at lutuin nang 1 minuto.
+> Timplahan ng asin at paminta. Ihain.
+
+@ bulanglang | Bulanglang | Batangas Vegetable Soup | Gulay | 6 | https://panlasangpinoy.com/bulanglang/
+d: Sabaw ng gulay na pinakuluan sa hugas-bigas. Magaan at puno ng gulay.
+- papaya_hilaw 300 | 1 maliit na hilaw na papaya, hiniwa
+- kalabasa 280 | 2 tasang kalabasa, hiniwa
+- patola 200 | 1 patola, hiniwa
+- tanglad 10 | 1 tangkay ng tanglad (hindi kailangan)
+- kamatis 300 | 3 katamtamang kamatis, hiniwa
+- okra 150 | 10 hanggang 15 pirasong okra
+- malunggay 30 | 1 tasang dahon ng malunggay
+- bawang 20 | 4 butil ng bawang, dinikdik
+- luya 15 | 1 hinlalaking luya, tinadtad
+- asin 8 | 1 hanggang 2 kutsaritang asin
+- tubig 1200 | 5 tasang hugas-bigas
+> Pakuluan ang hugas-bigas sa kaserola.
+> Ilagay ang bawang, luya at tanglad. Pakuluan nang 5 hanggang 7 minuto. Alisin ang tanglad.
+> Ilagay ang papaya at kalabasa. Pakuluan nang 6 minuto.
+> Ilagay ang kamatis, okra at patola. Lutuin nang 3 hanggang 4 minuto.
+> Ilagay ang malunggay at asin. Patayin ang apoy at ihain.
+
+@ lumpiang-ubod | Lumpiang Ubod | Fresh Heart of Palm Spring Rolls | Gulay | 6 | https://panlasangpinoy.com/lumpiang-ubod/
+d: Sariwang lumpia na may ubod, baboy at hipon, binalot sa lutong-bahay na balat at nilagyan ng matamis na sarsa at mani.
+- ubod 450 | 1/2 kilong ubod, hiniwa nang manipis
+- baboy_kasim 115 | 1/8 kilong baboy, hiniwa nang manipis
+- hipon 150 | 12 pirasong hipon, nilinis
+- karot 120 | 1 karot, hiniwa nang pahaba
+- perehil 8 | 2 kutsarang tinadtad na perehil
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 50 | 10 butil ng bawang, dinikdik (4 sa palaman, 6 sa sarsa)
+- mantika 60 | mantika para sa paggisa at sa balat
+- patis 10 | patis at paminta, ayon sa panlasa
+- pampalasa_cube 10 | 1 pirasong pampalasang cube
+- letsugas 80 | 8 dahon ng letsugas
+- mani 70 | 1/2 tasang dinurog na mani
+- harina 125 | 1 tasang harina (para sa balat)
+- itlog 100 | 2 itlog (para sa balat)
+- asukal_pula 75 | 6 na kutsarang asukal na pula (para sa sarsa)
+- toyo 24 | 1 1/2 kutsarang toyo (para sa sarsa)
+- gawgaw 8 | 1 kutsarang gawgaw (para sa sarsa)
+- tubig 960 | tubig para sa palaman, balat at sarsa
+> Palaman: igisa ang sibuyas at bawang sa mantika. Ilagay ang baboy at lutuin hanggang pumula.
+> Lagyan ng 1 tasang tubig at ang cube. Hayaang kumulo hanggang matuyo.
+> Ilagay ang ubod, karot at hipon. Timplahan ng perehil, paminta at patis. Itabi.
+> Sarsa: pakuluan ang 1 1/2 tasang tubig, asukal, toyo at bawang. Palaputin gamit ang gawgaw na tinunaw sa kaunting tubig.
+> Balat: batihin ang itlog, 2 kutsarang mantika, 1 1/2 tasang tubig at harina hanggang makinis. Lutuin nang manipis sa kawaling may kaunting mantika.
+> Ilagay ang letsugas at palaman sa balat at balutin. Buhusan ng sarsa at budburan ng mani.
+
+@ ginisang-labanos | Ginisang Labanos | Sauteed Radish | Gulay | 3 | https://panlasangpinoy.com/ginisang-labanos-recipe/
+d: Labanos at karot na ginisa kasama ng baboy at hibi. Mura at masarap.
+- labanos 450 | 1/2 kilong labanos, hiniwa nang makapal at pahaba
+- karot 120 | 1 karot, hiniwa nang pahaba
+- kamatis 100 | 1 kamatis, hiniwa
+- baboy_kasim 110 | 3/4 tasang baboy, hiniwa nang manipis
+- hibi 50 | 3/4 tasang hibi
+- sibuyas 110 | 1 sibuyas, hiniwa
+- bawang 15 | 3 butil ng bawang, dinikdik
+- patis 10 | 2 kutsaritang patis
+- tubig 120 | 1/2 tasang tubig
+- paminta 1 | 1/2 kutsaritang paminta
+- mantika 27 | 2 kutsarang mantika
+> Initin ang mantika. Igisa ang bawang at sibuyas hanggang lumambot.
+> Ilagay ang kamatis at lutuin nang 3 minuto.
+> Ilagay ang baboy at lutuin nang 5 minuto.
+> Ibuhos ang tubig at pakuluan. Takpan at hinaan ang apoy nang 10 minuto.
+> Ilagay ang labanos at karot. Takpan at lutuin nang 5 minuto.
+> Ilagay ang hibi, patis at paminta. Lutuin nang 10 minuto pa. Ihain kasama ng kanin.

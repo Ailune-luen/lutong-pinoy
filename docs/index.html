@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lutong Pinoy</title>
+<meta name="description" content="Mga lutong Pilipino na may sangkap, hakbang at tantiyang nutrisyon. May libreng JSON API.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./">Lutong <span>Pinoy</span></a>
+  <nav><a href="./">Mga Luto</a><a href="api.html">API</a></nav>
+</div></header>
+
+<main class="wrap">
+  <h1>Mga Lutong Pilipino</h1>
+  <p class="lead">307 na luto na may sangkap, madaling hakbang, at tantiyang nutrisyon bawat hain.</p>
+
+  <div class="tools">
+    <input id="q" type="search" placeholder="Hanapin: adobo, monggo, tinola..." aria-label="Hanapin ang luto">
+    <select id="cat" aria-label="Kategorya"><option value="">Lahat ng kategorya</option></select>
+    <select id="tag" aria-label="Para sa kalusugan"><option value="">Lahat ng health need</option></select>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <ul class="grid" id="list"></ul>
+
+  <noscript><ul><li><a href="dish.html?d=adobong-atay-at-balunbalunan">Adobong Atay at Balunbalunan</a></li>
+<li><a href="dish.html?d=adobong-baboy">Adobong Baboy</a></li>
+<li><a href="dish.html?d=adobong-baboy-may-itlog">Adobong Baboy na may Itlog</a></li>
+<li><a href="dish.html?d=adobong-baboy-sa-gata">Adobong Baboy sa Gata</a></li>
+<li><a href="dish.html?d=adobong-hipon-sa-gata">Adobong Hipon sa Gata</a></li>
+<li><a href="dish.html?d=adobong-isda">Adobong Isda</a></li>
+<li><a href="dish.html?d=adobong-kangkong">Adobong Kangkong</a></li>
+<li><a href="dish.html?d=adobong-manok">Adobong Manok</a></li>
+<li><a href="dish.html?d=adobong-manok-sa-gata">Adobong Manok sa Gata</a></li>
+<li><a href="dish.html?d=adobong-paa-ng-manok">Adobong Paa ng Manok</a></li>
+<li><a href="dish.html?d=adobong-pusit">Adobong Pusit</a></li>
+<li><a href="dish.html?d=adobong-puti-na-manok">Adobong Puti na Manok</a></li>
+<li><a href="dish.html?d=adobong-sitaw-at-kangkong">Adobong Sitaw at Kangkong</a></li>
+<li><a href="dish.html?d=adobong-tahong">Adobong Tahong</a></li>
+<li><a href="dish.html?d=adobong-talong">Adobong Talong</a></li>
+<li><a href="dish.html?d=afritadang-baboy">Afritadang Baboy</a></li>
+<li><a href="dish.html?d=afritadang-manok">Afritadang Manok</a></li>
+<li><a href="dish.html?d=arroz-valenciana">Arroz a la Valenciana</a></li>
+<li><a href="dish.html?d=arroz-caldo">Arroz Caldo</a></li>
+<li><a href="dish.html?d=arroz-caldo-may-tokwa">Arroz Caldo na may Tokwa</a></li>
+<li><a href="dish.html?d=asadong-baboy">Asadong Baboy</a></li>
+<li><a href="dish.html?d=asadong-manok">Asadong Manok</a></li>
+<li><a href="dish.html?d=atchara">Atchara</a></li>
+<li><a href="dish.html?d=baboy-sa-tausi">Baboy sa Tausi</a></li>
+<li><a href="dish.html?d=bagnet">Bagnet</a></li>
+<li><a href="dish.html?d=bagoong-rice">Bagoong Rice</a></li>
+<li><a href="dish.html?d=baka-at-ampalaya">Baka at Ampalaya</a></li>
+<li><a href="dish.html?d=balbacua">Balbacua</a></li>
+<li><a href="dish.html?d=bam-i">Bam-i</a></li>
+<li><a href="dish.html?d=banana-cue">Banana Cue</a></li>
+<li><a href="dish.html?d=bangsilog">Bangsilog</a></li>
+<li><a href="dish.html?d=barbecue-na-baboy">Barbecue na Baboy</a></li>
+<li><a href="dish.html?d=batchoy-tagalog">Batchoy Tagalog</a></li>
+<li><a href="dish.html?d=beef-pares">Beef Pares</a></li>
+<li><a href="dish.html?d=bibingka">Bibingka</a></li>
+<li><a href="dish.html?d=bicol-express">Bicol Express</a></li>
+<li><a href="dish.html?d=bicol-express-na-bangus">Bicol Express na Bangus</a></li>
+<li><a href="dish.html?d=bicol-express-na-manok">Bicol Express na Manok</a></li>
+<li><a href="dish.html?d=biko">Biko</a></li>
+<li><a href="dish.html?d=binagoongang-baboy">Binagoongang Baboy</a></li>
+<li><a href="dish.html?d=binagoongang-baboy-sa-gata">Binagoongang Baboy sa Gata</a></li>
+<li><a href="dish.html?d=binagoongang-manok">Binagoongang Manok</a></li>
+<li><a href="dish.html?d=binagoongang-talong">Binagoongang Talong</a></li>
+<li><a href="dish.html?d=binignit">Binignit</a></li>
+<li><a href="dish.html?d=bistek-na-atay">Bistek na Atay</a></li>
+<li><a href="dish.html?d=bistek-tagalog">Bistek Tagalog</a></li>
+<li><a href="dish.html?d=bopis">Bopis</a></li>
+<li><a href="dish.html?d=bopis-na-manok">Bopis na Manok</a></li>
+<li><a href="dish.html?d=buchi">Buchi</a></li>
+<li><a href="dish.html?d=buko-pandan">Buko Pandan</a></li>
+<li><a href="dish.html?d=buko-pie">Buko Pie</a></li>
+<li><a href="dish.html?d=buko-salad">Buko Salad</a></li>
+<li><a href="dish.html?d=bulalo">Bulalo</a></li>
+<li><a href="dish.html?d=bulanglang">Bulanglang</a></li>
+<li><a href="dish.html?d=camaron-rebosado">Camaron Rebosado</a></li>
+<li><a href="dish.html?d=cassava-cake">Cassava Cake</a></li>
+<li><a href="dish.html?d=cathedral-window">Cathedral Window</a></li>
+<li><a href="dish.html?d=champorado">Champorado</a></li>
+<li><a href="dish.html?d=champorado-at-tuyo">Champorado at Tuyo</a></li>
+<li><a href="dish.html?d=chicharon-bulaklak">Chicharon Bulaklak</a></li>
+<li><a href="dish.html?d=chicken-inasal">Chicken Inasal</a></li>
+<li><a href="dish.html?d=chicken-mami">Chicken Mami</a></li>
+<li><a href="dish.html?d=chicken-pastel">Chicken Pastel</a></li>
+<li><a href="dish.html?d=chopsuey">Chopsuey</a></li>
+<li><a href="dish.html?d=crispy-na-talong">Crispy na Talong</a></li>
+<li><a href="dish.html?d=crispy-pata">Crispy Pata</a></li>
+<li><a href="dish.html?d=curry-na-itlog">Curry na Itlog</a></li>
+<li><a href="dish.html?d=curry-na-manok">Curry na Manok</a></li>
+<li><a href="dish.html?d=daing-na-bangus">Daing na Bangus</a></li>
+<li><a href="dish.html?d=danggit-silog">Danggit Silog</a></li>
+<li><a href="dish.html?d=dinakdakan">Dinakdakan</a></li>
+<li><a href="dish.html?d=dinengdeng">Dinengdeng</a></li>
+<li><a href="dish.html?d=dinuguan">Dinuguan</a></li>
+<li><a href="dish.html?d=egg-pie">Egg Pie</a></li>
+<li><a href="dish.html?d=embutido">Embutido</a></li>
+<li><a href="dish.html?d=empanadang-baboy">Empanadang Baboy</a></li>
+<li><a href="dish.html?d=ensaladang-ampalaya">Ensaladang Ampalaya</a></li>
+<li><a href="dish.html?d=ensaladang-dilis">Ensaladang Dilis</a></li>
+<li><a href="dish.html?d=ensaladang-pipino">Ensaladang Pipino</a></li>
+<li><a href="dish.html?d=ensaladang-talong">Ensaladang Talong</a></li>
+<li><a href="dish.html?d=escabeche">Escabeche</a></li>
+<li><a href="dish.html?d=espasol">Espasol</a></li>
+<li><a href="dish.html?d=estofadong-baboy">Estofadong Baboy</a></li>
+<li><a href="dish.html?d=estofadong-pata">Estofadong Pata</a></li>
+<li><a href="dish.html?d=filipino-spaghetti">Filipino Spaghetti</a></li>
+<li><a href="dish.html?d=fruit-salad">Fruit Salad</a></li>
+<li><a href="dish.html?d=ginataang-alimasag">Ginataang Alimasag</a></li>
+<li><a href="dish.html?d=ginataang-baboy">Ginataang Baboy</a></li>
+<li><a href="dish.html?d=ginataang-bangus">Ginataang Bangus</a></li>
+<li><a href="dish.html?d=ginataang-bilo-bilo-may-langka">Ginataang Bilo-Bilo na may Langka</a></li>
+<li><a href="dish.html?d=ginataang-galunggong">Ginataang Galunggong</a></li>
+<li><a href="dish.html?d=ginataang-halo-halo">Ginataang Halo-Halo</a></li>
+<li><a href="dish.html?d=ginataang-hipon">Ginataang Hipon</a></li>
+<li><a href="dish.html?d=ginataang-hipon-sitaw-kalabasa">Ginataang Hipon, Sitaw at Kalabasa</a></li>
+<li><a href="dish.html?d=ginataang-kalabasa">Ginataang Kalabasa</a></li>
+<li><a href="dish.html?d=ginataang-kalabasa-at-sitaw">Ginataang Kalabasa at Sitaw</a></li>
+<li><a href="dish.html?d=ginataang-langka-may-baboy">Ginataang Langka na may Baboy</a></li>
+<li><a href="dish.html?d=ginataang-langka-may-dilis">Ginataang Langka na may Malunggay at Dilis</a></li>
+<li><a href="dish.html?d=ginataang-mais">Ginataang Mais</a></li>
+<li><a href="dish.html?d=ginataang-mais-at-monggo">Ginataang Mais at Monggo</a></li>
+<li><a href="dish.html?d=ginataang-manok">Ginataang Manok</a></li>
+<li><a href="dish.html?d=ginataang-manok-may-papaya">Ginataang Manok na may Papaya</a></li>
+<li><a href="dish.html?d=ginataang-monggo-may-tokwa">Ginataang Monggo na may Tokwa at Malunggay</a></li>
+<li><a href="dish.html?d=ginataang-papaya">Ginataang Papaya</a></li>
+<li><a href="dish.html?d=ginataang-puso-ng-saging">Ginataang Puso ng Saging</a></li>
+<li><a href="dish.html?d=ginataang-sitaw-at-kalabasa-may-tilapia">Ginataang Sitaw at Kalabasa na may Pritong Tilapia</a></li>
+<li><a href="dish.html?d=ginataang-tahong">Ginataang Tahong</a></li>
+<li><a href="dish.html?d=ginataang-talong-may-malunggay-at-tokwa">Ginataang Talong na may Malunggay at Tokwa</a></li>
+<li><a href="dish.html?d=ginataang-tilapia">Ginataang Tilapia</a></li>
+<li><a href="dish.html?d=giniling-na-baboy">Giniling na Baboy</a></li>
+<li><a href="dish.html?d=ginisang-ampalaya-may-giniling">Ginisang Ampalaya na may Giniling</a></li>
+<li><a href="dish.html?d=ginisang-ampalaya-may-itlog">Ginisang Ampalaya na may Itlog</a></li>
+<li><a href="dish.html?d=ginisang-baguio-beans">Ginisang Baguio Beans</a></li>
+<li><a href="dish.html?d=ginisang-gulay">Ginisang Gulay</a></li>
+<li><a href="dish.html?d=ginisang-kangkong-at-baboy">Ginisang Kangkong at Baboy</a></li>
+<li><a href="dish.html?d=ginisang-labanos">Ginisang Labanos</a></li>
+<li><a href="dish.html?d=ginisang-monggo">Ginisang Monggo</a></li>
+<li><a href="dish.html?d=ginisang-monggo-may-dilis">Ginisang Monggo na may Dilis</a></li>
+<li><a href="dish.html?d=ginisang-monggo-may-kalabasa">Ginisang Monggo na may Kalabasa</a></li>
+<li><a href="dish.html?d=ginisang-papaya">Ginisang Papaya</a></li>
+<li><a href="dish.html?d=ginisang-pechay-at-giniling">Ginisang Pechay at Giniling</a></li>
+<li><a href="dish.html?d=ginisang-pusit">Ginisang Pusit</a></li>
+<li><a href="dish.html?d=ginisang-puso-ng-saging">Ginisang Puso ng Saging</a></li>
+<li><a href="dish.html?d=ginisang-repolyo">Ginisang Repolyo</a></li>
+<li><a href="dish.html?d=ginisang-sardinas">Ginisang Sardinas</a></li>
+<li><a href="dish.html?d=ginisang-sayote">Ginisang Sayote</a></li>
+<li><a href="dish.html?d=ginisang-sigarilyas">Ginisang Sigarilyas</a></li>
+<li><a href="dish.html?d=ginisang-sitaw">Ginisang Sitaw</a></li>
+<li><a href="dish.html?d=ginisang-togue">Ginisang Togue</a></li>
+<li><a href="dish.html?d=ginisang-upo-at-kalabasa">Ginisang Upo at Kalabasa</a></li>
+<li><a href="dish.html?d=ginisang-upo">Ginisang Upo na may Giniling at Hipon</a></li>
+<li><a href="dish.html?d=ginisang-upo-may-sardinas">Ginisang Upo na may Sardinas</a></li>
+<li><a href="dish.html?d=gising-gising">Gising-Gising</a></li>
+<li><a href="dish.html?d=goto">Goto</a></li>
+<li><a href="dish.html?d=gotong-batangas">Gotong Batangas</a></li>
+<li><a href="dish.html?d=guisantes-na-manok">Guisantes na Manok</a></li>
+<li><a href="dish.html?d=halabos-na-hipon">Halabos na Hipon</a></li>
+<li><a href="dish.html?d=halo-halo">Halo-Halo</a></li>
+<li><a href="dish.html?d=hamonadong-baboy">Hamonadong Baboy</a></li>
+<li><a href="dish.html?d=hamonadong-manok">Hamonadong Manok</a></li>
+<li><a href="dish.html?d=hardinera">Hardinera</a></li>
+<li><a href="dish.html?d=humbang-baboy-may-tokwa">Humbang Baboy na may Tokwa</a></li>
+<li><a href="dish.html?d=humbang-bisaya">Humbang Bisaya</a></li>
+<li><a href="dish.html?d=humbang-pata">Humbang Pata</a></li>
+<li><a href="dish.html?d=igado">Igado</a></li>
+<li><a href="dish.html?d=igadong-manok">Igadong Manok</a></li>
+<li><a href="dish.html?d=inihaw-na-bangus">Inihaw na Bangus</a></li>
+<li><a href="dish.html?d=inihaw-na-galunggong">Inihaw na Galunggong</a></li>
+<li><a href="dish.html?d=inihaw-na-liempo">Inihaw na Liempo</a></li>
+<li><a href="dish.html?d=inihaw-na-pusit">Inihaw na Pusit</a></li>
+<li><a href="dish.html?d=java-rice">Java Rice</a></li>
+<li><a href="dish.html?d=kalamay-hati">Kalamay Hati</a></li>
+<li><a href="dish.html?d=kalderetang-baka">Kalderetang Baka</a></li>
+<li><a href="dish.html?d=kalderetang-batangas">Kalderetang Batangas</a></li>
+<li><a href="dish.html?d=kalderetang-kambing">Kalderetang Kambing</a></li>
+<li><a href="dish.html?d=kalderetang-manok">Kalderetang Manok</a></li>
+<li><a href="dish.html?d=kamote-cue">Kamote Cue</a></li>
+<li><a href="dish.html?d=kangkong-at-bagoong">Kangkong at Bagoong</a></li>
+<li><a href="dish.html?d=kangkong-at-giniling-sa-oyster-sauce">Kangkong at Giniling sa Oyster Sauce</a></li>
+<li><a href="dish.html?d=kangkong-at-tokwa">Kangkong at Tokwa</a></li>
+<li><a href="dish.html?d=kare-kare">Kare-Kare</a></li>
+<li><a href="dish.html?d=kare-kareng-pata-ng-baboy">Kare-Kareng Pata ng Baboy</a></li>
+<li><a href="dish.html?d=kare-kareng-tuwalya">Kare-Kareng Tuwalya</a></li>
+<li><a href="dish.html?d=kbl-kadyos-baboy-langka">KBL (Kadyos, Baboy at Langka)</a></li>
+<li><a href="dish.html?d=kilawing-kambing">Kilawing Kambing</a></li>
+<li><a href="dish.html?d=kilawing-puso-ng-saging">Kilawing Puso ng Saging</a></li>
+<li><a href="dish.html?d=kinamatisang-baboy">Kinamatisang Baboy</a></li>
+<li><a href="dish.html?d=kinamatisang-isda">Kinamatisang Isda</a></li>
+<li><a href="dish.html?d=kinamatisang-manok">Kinamatisang Manok</a></li>
+<li><a href="dish.html?d=kinilaw-na-tanigue">Kinilaw na Tanigue</a></li>
+<li><a href="dish.html?d=kutsinta">Kutsinta</a></li>
+<li><a href="dish.html?d=kwek-kwek">Kwek-Kwek</a></li>
+<li><a href="dish.html?d=la-paz-batchoy">La Paz Batchoy</a></li>
+<li><a href="dish.html?d=laing">Laing</a></li>
+<li><a href="dish.html?d=laswa">Laswa</a></li>
+<li><a href="dish.html?d=leche-flan">Leche Flan</a></li>
+<li><a href="dish.html?d=leche-puto">Leche Puto</a></li>
+<li><a href="dish.html?d=lechon-kawali">Lechon Kawali</a></li>
+<li><a href="dish.html?d=lechon-manok">Lechon Manok</a></li>
+<li><a href="dish.html?d=lechon-paksiw">Lechon Paksiw</a></li>
+<li><a href="dish.html?d=lengua-estofado">Lengua Estofado</a></li>
+<li><a href="dish.html?d=longganisang-hubad">Longganisang Hubad</a></li>
+<li><a href="dish.html?d=longsilog">Longsilog</a></li>
+<li><a href="dish.html?d=lugaw">Lugaw</a></li>
+<li><a href="dish.html?d=lumpiang-hubad">Lumpiang Hubad</a></li>
+<li><a href="dish.html?d=lumpiang-manok">Lumpiang Manok</a></li>
+<li><a href="dish.html?d=lumpiang-sariwa">Lumpiang Sariwa</a></li>
+<li><a href="dish.html?d=lumpiang-shanghai">Lumpiang Shanghai</a></li>
+<li><a href="dish.html?d=lumpiang-togue">Lumpiang Togue</a></li>
+<li><a href="dish.html?d=lumpiang-ubod">Lumpiang Ubod</a></li>
+<li><a href="dish.html?d=maja-blanca">Maja Blanca</a></li>
+<li><a href="dish.html?d=maruya">Maruya</a></li>
+<li><a href="dish.html?d=mechadong-baka">Mechadong Baka</a></li>
+<li><a href="dish.html?d=menudong-baboy">Menudong Baboy</a></li>
+<li><a href="dish.html?d=menudong-manok">Menudong Manok</a></li>
+<li><a href="dish.html?d=minatamis-na-saging">Minatamis na Saging</a></li>
+<li><a href="dish.html?d=misua-sardinas-at-patola">Misua na may Sardinas at Patola</a></li>
+<li><a href="dish.html?d=monggo-may-baboy-at-galunggong">Monggo na may Baboy at Piniritong Galunggong</a></li>
+<li><a href="dish.html?d=monggo-pinakbet">Monggo Pinakbet</a></li>
+<li><a href="dish.html?d=nilagang-baboy">Nilagang Baboy</a></li>
+<li><a href="dish.html?d=nilagang-baka">Nilagang Baka</a></li>
+<li><a href="dish.html?d=nilagang-baka-may-kalabasa">Nilagang Baka na may Kalabasa</a></li>
+<li><a href="dish.html?d=nilagang-manok">Nilagang Manok</a></li>
+<li><a href="dish.html?d=nilasing-na-hipon">Nilasing na Hipon</a></li>
+<li><a href="dish.html?d=nilupak">Nilupak</a></li>
+<li><a href="dish.html?d=odong">Odong</a></li>
+<li><a href="dish.html?d=paksiw-na-bangus">Paksiw na Bangus</a></li>
+<li><a href="dish.html?d=paksiw-na-galunggong">Paksiw na Galunggong</a></li>
+<li><a href="dish.html?d=paksiw-na-manok">Paksiw na Manok</a></li>
+<li><a href="dish.html?d=paksiw-na-pata">Paksiw na Pata</a></li>
+<li><a href="dish.html?d=palitaw">Palitaw</a></li>
+<li><a href="dish.html?d=pancit-batil-patung">Pancit Batil Patung</a></li>
+<li><a href="dish.html?d=pancit-bihon">Pancit Bihon Guisado</a></li>
+<li><a href="dish.html?d=pancit-cabagan">Pancit Cabagan</a></li>
+<li><a href="dish.html?d=pancit-canton">Pancit Canton</a></li>
+<li><a href="dish.html?d=pancit-chami">Pancit Chami</a></li>
+<li><a href="dish.html?d=pancit-habhab">Pancit Habhab</a></li>
+<li><a href="dish.html?d=pancit-luglug">Pancit Luglug</a></li>
+<li><a href="dish.html?d=pancit-malabon">Pancit Malabon</a></li>
+<li><a href="dish.html?d=pancit-molo">Pancit Molo</a></li>
+<li><a href="dish.html?d=pancit-palabok">Pancit Palabok</a></li>
+<li><a href="dish.html?d=pancit-sotanghon">Pancit Sotanghon</a></li>
+<li><a href="dish.html?d=papaitan">Papaitan</a></li>
+<li><a href="dish.html?d=pata-tim">Pata Tim</a></li>
+<li><a href="dish.html?d=pesang-isda">Pesang Isda</a></li>
+<li><a href="dish.html?d=pesang-manok">Pesang Manok</a></li>
+<li><a href="dish.html?d=picadillo">Picadillo</a></li>
+<li><a href="dish.html?d=pichi-pichi">Pichi-Pichi</a></li>
+<li><a href="dish.html?d=pinakbet-ilocano">Pinakbet Ilocano</a></li>
+<li><a href="dish.html?d=pinangat-na-galunggong">Pinangat na Galunggong sa Kamias</a></li>
+<li><a href="dish.html?d=pinangat-na-isda">Pinangat na Isda</a></li>
+<li><a href="dish.html?d=pinaputok-na-tilapia">Pinaputok na Tilapia</a></li>
+<li><a href="dish.html?d=cassava-cake-na-pinasingawan">Pinasingawang Cassava Cake</a></li>
+<li><a href="dish.html?d=pinatisang-manok">Pinatisang Manok</a></li>
+<li><a href="dish.html?d=pininyahang-manok">Pininyahang Manok</a></li>
+<li><a href="dish.html?d=piniritong-tilapia">Piniritong Tilapia</a></li>
+<li><a href="dish.html?d=pocherong-baka">Pocherong Baka</a></li>
+<li><a href="dish.html?d=pocherong-bulalo">Pocherong Bulalo</a></li>
+<li><a href="dish.html?d=pocherong-isda">Pocherong Isda</a></li>
+<li><a href="dish.html?d=polvoron">Polvoron</a></li>
+<li><a href="dish.html?d=pork-steak">Pork Steak</a></li>
+<li><a href="dish.html?d=puto-bumbong">Puto Bumbong</a></li>
+<li><a href="dish.html?d=puto-de-ube">Puto de Ube</a></li>
+<li><a href="dish.html?d=puto-keso">Puto Keso</a></li>
+<li><a href="dish.html?d=puto-cake">Puto sa Llanera</a></li>
+<li><a href="dish.html?d=rellenong-pusit">Rellenong Pusit</a></li>
+<li><a href="dish.html?d=fishball-soup">Sabaw na may Fishball</a></li>
+<li><a href="dish.html?d=saging-con-hielo">Saging con Hielo</a></li>
+<li><a href="dish.html?d=sago-at-gulaman">Sago at Gulaman</a></li>
+<li><a href="dish.html?d=sapin-sapin">Sapin-Sapin</a></li>
+<li><a href="dish.html?d=sarciadong-isda">Sarciadong Isda</a></li>
+<li><a href="dish.html?d=sarciadong-itlog">Sarciadong Itlog</a></li>
+<li><a href="dish.html?d=sarciadong-manok">Sarciadong Manok</a></li>
+<li><a href="dish.html?d=sarciadong-pechay">Sarciadong Pechay</a></li>
+<li><a href="dish.html?d=sinabawang-isda-at-gulay">Sinabawang Isda at Gulay</a></li>
+<li><a href="dish.html?d=sinaing-na-tulingan">Sinaing na Tulingan</a></li>
+<li><a href="dish.html?d=sinampalukang-kambing">Sinampalukang Kambing</a></li>
+<li><a href="dish.html?d=sinampalukang-manok">Sinampalukang Manok</a></li>
+<li><a href="dish.html?d=sinampalukang-tilapia">Sinampalukang Tilapia</a></li>
+<li><a href="dish.html?d=sinangag">Sinangag</a></li>
+<li><a href="dish.html?d=sinanglay-na-tilapia">Sinanglay na Tilapia</a></li>
+<li><a href="dish.html?d=sinigang-na-baboy">Sinigang na Baboy</a></li>
+<li><a href="dish.html?d=sinigang-na-baboy-sa-kamias">Sinigang na Baboy sa Kamias</a></li>
+<li><a href="dish.html?d=sinigang-na-baka">Sinigang na Baka</a></li>
+<li><a href="dish.html?d=sinigang-na-bangus">Sinigang na Bangus</a></li>
+<li><a href="dish.html?d=sinigang-na-bangus-sa-bayabas">Sinigang na Bangus sa Bayabas</a></li>
+<li><a href="dish.html?d=sinigang-na-hipon">Sinigang na Hipon</a></li>
+<li><a href="dish.html?d=sinigang-na-panga-ng-tuna">Sinigang na Panga ng Tuna</a></li>
+<li><a href="dish.html?d=sinigang-na-sardinas">Sinigang na Sardinas</a></li>
+<li><a href="dish.html?d=sinigang-na-sugpo">Sinigang na Sugpo</a></li>
+<li><a href="dish.html?d=sinigang-sa-miso">Sinigang sa Miso</a></li>
+<li><a href="dish.html?d=sinuglaw">Sinuglaw</a></li>
+<li><a href="dish.html?d=siomai-na-baboy">Siomai na Baboy</a></li>
+<li><a href="dish.html?d=siomai-na-manok">Siomai na Manok</a></li>
+<li><a href="dish.html?d=sisig-na-baboy">Sisig na Baboy</a></li>
+<li><a href="dish.html?d=sopas-na-manok">Sopas na Manok</a></li>
+<li><a href="dish.html?d=sotanghon-soup-na-manok">Sopas na Sotanghon at Manok</a></li>
+<li><a href="dish.html?d=suam-na-mais">Suam na Mais</a></li>
+<li><a href="dish.html?d=suman-cassava">Suman na Kamoteng Kahoy</a></li>
+<li><a href="dish.html?d=suman-sa-ibos">Suman sa Ibos</a></li>
+<li><a href="dish.html?d=suman-sa-lihiya">Suman sa Lihiya</a></li>
+<li><a href="dish.html?d=taho">Taho</a></li>
+<li><a href="dish.html?d=tahong-bicol-express">Tahong Bicol Express</a></li>
+<li><a href="dish.html?d=tapsilog">Tapsilog</a></li>
+<li><a href="dish.html?d=tinolang-bangus">Tinolang Bangus</a></li>
+<li><a href="dish.html?d=tinolang-halaan">Tinolang Halaan</a></li>
+<li><a href="dish.html?d=tinolang-isda">Tinolang Isda</a></li>
+<li><a href="dish.html?d=tinolang-manok">Tinolang Manok</a></li>
+<li><a href="dish.html?d=tinolang-manok-sa-gata">Tinolang Manok sa Gata</a></li>
+<li><a href="dish.html?d=tinolang-tahong">Tinolang Tahong</a></li>
+<li><a href="dish.html?d=tocino">Tocino</a></li>
+<li><a href="dish.html?d=tokwa-at-kangkong-sa-oyster-sauce">Tokwa at Kangkong sa Oyster Sauce</a></li>
+<li><a href="dish.html?d=tokwa-sisig">Tokwa Sisig</a></li>
+<li><a href="dish.html?d=tokwat-baboy">Tokwa&#x27;t Baboy</a></li>
+<li><a href="dish.html?d=tortang-giniling">Tortang Giniling</a></li>
+<li><a href="dish.html?d=tortang-talong">Tortang Talong</a></li>
+<li><a href="dish.html?d=tortang-talong-may-giniling">Tortang Talong na may Giniling</a></li>
+<li><a href="dish.html?d=tortang-tuna">Tortang Tuna na may Spinach</a></li>
+<li><a href="dish.html?d=tuna-sisig">Tuna Sisig</a></li>
+<li><a href="dish.html?d=turon">Turon</a></li>
+<li><a href="dish.html?d=ube-halaya">Ube Halaya</a></li>
+<li><a href="dish.html?d=ube-halaya-may-keso">Ube Halaya na may Keso</a></li>
+<li><a href="dish.html?d=ube-kalamay">Ube Kalamay</a></li>
+<li><a href="dish.html?d=ukoy-na-dulong">Ukoy na Dulong</a></li>
+<li><a href="dish.html?d=ukoy-na-hipon">Ukoy na Hipon</a></li>
+<li><a href="dish.html?d=utan-bisaya">Utan Bisaya</a></li>
+<li><a href="dish.html?d=yema">Yema</a></li></ul></noscript>
+
+  <footer>
+    Ang mga resipe ay batay sa mga lutong itinuturo sa <a href="https://panlasangpinoy.com/">Panlasang Pinoy</a>.
+    Bawat luto ay may link sa pinagkunan. Ang nutrisyon ay tantiya lang at hindi sinuri sa laboratoryo.
+  </footer>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let all = [], tags = {};
+
+function show() {
+  const q = $('q').value.trim().toLowerCase(), cat = $('cat').value, tag = $('tag').value;
+  const hits = all.filter(d =>
+    (!q || (d.name + ' ' + d.english + ' ' + d.description).toLowerCase().includes(q)) &&
+    (!cat || d.category === cat) && (!tag || d.health_tags.includes(tag)));
+  $('count').textContent = hits.length + ' na luto';
+  $('list').innerHTML = hits.map(d => `<li><a class="card" href="dish.html?d=${encodeURIComponent(d.slug)}">
+    <h3>${esc(d.name)}</h3><p class="en">${esc(d.english)}</p>
+    <div class="facts">${d.nutrition.kcal} kcal · ${d.nutrition.protein} g protina · ${d.nutrition.sodium} mg sodium</div>
+    <span class="pill cat">${esc(d.category)}</span>${d.health_tags.map(t => `<span class="pill">${esc(tags[t])}</span>`).join('')}
+  </a></li>`).join('');
+}
+
+fetch('api/dishes.json').then(r => r.json()).then(data => {
+  all = data.dishes; tags = data.health_tags;
+  $('cat').innerHTML += data.categories.map(c => `<option>${esc(c)}</option>`).join('');
+  $('tag').innerHTML += Object.entries(tags).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('');
+  const p = new URLSearchParams(location.search);
+  $('q').value = p.get('q') || '';
+  show();
+});
+['q', 'cat', 'tag'].forEach(id => $(id).addEventListener('input', show));
+</script>
+</body>
+</html>

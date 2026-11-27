@@ -1,0 +1,244 @@
+@ arroz-caldo | Arroz Caldo | Chicken Rice Porridge with Ginger | Kanin | 6 | https://panlasangpinoy.com/arroz-caldo
+d: Malapot na lugaw na may manok, luya at kasubha, nilagyan ng nilagang itlog at piniritong bawang.
+- manok 650 | 1 kilong manok, hiniwa
+- bigas 140 | 3/4 tasang bigas
+- malagkit 140 | 3/4 tasang malagkit
+- pampalasa_cube 20 | 2 pirasong chicken cube
+- tubig 1000 | 4 na tasang tubig
+- bawang 40 | 8 butil ng bawang, tinadtad
+- sibuyas 330 | 3 sibuyas, tinadtad
+- itlog 400 | 8 nilagang itlog
+- sibuyas_dahon 100 | 1 tasang tinadtad na dahon ng sibuyas
+- luya 45 | 3 hinlalaking luya, hiniwa nang pahaba
+- luyang_dilaw 3 | 1 kutsaritang luyang dilaw at 1 kutsarang kasubha
+- patis 30 | patis at paminta, ayon sa panlasa
+- mantika 55 | 5 kutsarang mantika (bahagi lang ang naiiwan)
+> Iprito ang bawang sa mahinang apoy hanggang pumula. Itabi.
+> Igisa ang sibuyas sa natirang mantika, ilagay ang luya at lutuin nang 1 minuto.
+> Ilagay ang manok at lutuin hanggang pumula. Ilagay ang 2 kutsarang patis, saka ang bigas at malagkit.
+> Ibuhos ang tubig at pakuluan. Hinaan ang apoy at haluin nang madalas hanggang lumapot.
+> Ihalo ang cube, luyang dilaw at kasubha. Timplahan ng patis at paminta.
+> Lagyan ng itlog, piniritong bawang at dahon ng sibuyas. Ihain kasama ng kalamansi.
+
+@ arroz-caldo-may-tokwa | Arroz Caldo na may Tokwa | Chicken Rice Porridge with Fried Tofu | Kanin | 6 | https://panlasangpinoy.com/arroz-caldo-with-tokwa/
+d: Arroz caldo na may manok at piniritong tokwa sa ibabaw.
+- manok 900 | 1 buong manok, hiniwa
+- bigas 280 | 1 1/2 tasang bigas
+- tubig 1900 | 5 tasang tubig at 3 tasang sabaw ng manok
+- luya 30 | 2 hinlalaking luya, hiniwa
+- bawang 15 | 3 butil ng bawang, dinikdik
+- sibuyas 80 | 1 maliit na sibuyas, tinadtad
+- patis 45 | 3 kutsarang patis
+- tokwa 300 | 6 na pirasong piniritong tokwa, hiniwa
+- sibuyas_dahon 50 | 1/2 tasang tinadtad na dahon ng sibuyas
+- mantika 45 | 2 kutsarang mantika (at mantikang naiwan sa tokwa)
+> Hugasan ang bigas.
+> Initin ang mantika at igisa ang luya, bawang at sibuyas nang mga 3 minuto.
+> Ilagay ang manok at lutuin hanggang pumula.
+> Ilagay ang patis, bigas, tubig at sabaw. Pakuluan.
+> Hayaang kumulo nang mga 45 minuto habang hinahalo nang madalas hanggang lumapot.
+> Lagyan ng tokwa at dahon ng sibuyas. Timplahan ng paminta, patis at sili.
+
+@ goto | Goto | Beef Tripe Rice Porridge | Kanin | 4 | https://panlasangpinoy.com/special-goto-recipe/
+d: Lugaw na may tuwalya ng baka at bituka ng baboy, nilagyan ng itlog, chicharon at piniritong bawang.
+- bigas 185 | 1 tasang bigas
+- tuwalya 450 | 1/2 kilong tuwalya ng baka, nilinis
+- bituka_baboy 450 | 1/2 kilong malaking bituka ng baboy, nilinis
+- itlog 200 | 4 na nilagang itlog
+- tubig 1200 | 5 tasang tubig (at 6 na tasa pampakulo)
+- pampalasa_cube 10 | 2 kutsaritang beef powder o 1 cube
+- luyang_dilaw 2 | 1 kutsaritang luyang dilaw (hindi kailangan)
+- luya 20 | 2 kutsarang tinadtad na luya
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 70 | 5 butil ng bawang, 2 kutsaritang garlic powder at 1 ulong piniritong bawang
+- mantika 40 | 3 kutsarang mantika
+- sibuyas_dahon 25 | 1/4 tasang tinadtad na dahon ng sibuyas
+- chicharon 20 | 1/2 tasang dinurog na chicharon
+- asin 6 | asin at paminta, ayon sa panlasa
+> Hugasang mabuti nang ilang beses ang tuwalya at bituka para mawala ang amoy.
+> Pakuluan sa tubig na may 1 kutsaritang asin nang 2 hanggang 3 oras hanggang lumambot. Palamigin at hiwain.
+> Initin ang mantika at igisa ang sibuyas, luya at bawang.
+> Ilagay ang karne at lutuin nang 2 hanggang 3 minuto. Ihalo ang beef powder, luyang dilaw at garlic powder.
+> Ibuhos ang tubig, pakuluan at ilagay ang bigas. Hinaan ang apoy nang 30 hanggang 45 minuto, haluin at dagdagan ng tubig kung kailangan. Timplahan.
+> Lagyan ang bawat mangkok ng itlog, dahon ng sibuyas, piniritong bawang at chicharon.
+
+@ lugaw | Lugaw | Plain Rice Porridge | Kanin | 4 | https://panlasangpinoy.com/lugaw-recipe/
+d: Simpleng lugaw na bigas, tubig at asin, nilagyan ng pork floss. Magaan sa tiyan ng may sakit.
+- bigas 185 | 1 tasang bigas
+- tubig 1100 | 4 hanggang 5 tasang tubig
+- asin 10 | 2 kutsaritang asin
+- pork_floss 20 | 1/4 tasang pork floss
+> Pakuluan ang tubig sa kaserola.
+> Ilagay ang bigas at hayaang kumulo nang mga 30 minuto habang hinahalo paminsan-minsan hanggang lumapot.
+> Ihalo ang asin at lutuin nang 2 minuto pa.
+> Isalin sa mangkok at lagyan ng 1 kutsarang pork floss bawat isa.
+
+@ champorado | Champorado | Chocolate Rice Porridge | Kanin | 4 | https://panlasangpinoy.com/filipino-food-tsampurado-champorado-champurado-chocolate-rice-porridge-recipe/
+d: Matamis na lugaw na malagkit at tsokolate (tablea). Masarap sa umaga, lalo na kapag umuulan.
+- malagkit 200 | 1 tasang malagkit
+- tablea 100 | 4 na pirasong tablea o 8 kutsarang cocoa
+- asukal 100 | 1/2 tasang asukal
+- tubig 840 | 3 1/2 tasang tubig
+- gatas_kondensada 40 | gatas na kondensada sa ibabaw (hindi kailangan)
+> Pakuluan ang 2 1/2 tasang tubig.
+> Ilagay ang malagkit at pakuluan nang ilang minuto.
+> Tunawin ang tablea sa 1 tasang maligamgam na tubig at ibuhos sa kaserola habang hinahalo.
+> Lutuin nang 12 hanggang 18 minuto hanggang lumambot ang bigas, saka ilagay ang asukal at hayaang kumulo nang mga 5 minuto hanggang lumapot.
+> Isalin sa mangkok at lagyan ng gatas na kondensada kung gusto.
+
+@ champorado-at-tuyo | Champorado at Tuyo | Chocolate Porridge with Fried Dried Fish | Kanin | 4 | https://panlasangpinoy.com/champorado-with-tuyo-chocolate-porridge-with-salted-dried-fish/
+d: Champorado na kapares ng malutong na tuyo. Matamis at maalat sa isang kainan.
+- malagkit 200 | 1 tasang malagkit
+- tubig 1100 | 4 hanggang 5 tasang tubig
+- asukal 100 | 1/2 tasang asukal
+- tablea 100 | 4 na pirasong tablea
+- asin 0.5 | kaunting asin
+- tuyo 90 | 6 hanggang 12 pirasong tuyo
+- mantika 20 | mantika para sa pagprito ng tuyo
+> Pakuluan ang 4 na tasang tubig.
+> Ihalo ang asukal at tablea hanggang matunaw.
+> Ilagay ang asin at malagkit. Pakuluan muli.
+> Hinaan ang apoy at haluin nang madalas. Dagdagan ng tubig kung kailangan hanggang lumapot.
+> Iprito ang tuyo hanggang lumutong.
+> Ihain ang champorado kasama ng tuyo.
+
+@ sinangag | Sinangag | Garlic Fried Rice | Kanin | 3 | https://panlasangpinoy.com/sinangag-recipe/
+d: Bahaw na kanin na iginisa sa maraming bawang. Kapares ng halos lahat ng almusal ng Pilipino.
+- kanin 480 | 3 tasang bahaw na kanin
+- bawang 25 | 5 butil ng bawang, dinikdik
+- asin 3 | 1/2 kutsaritang asin
+- mantika 35 | 2 1/2 kutsarang mantika
+> Ibuhos ang mantika sa malapad na kawali sa mahinang apoy at ilagay ang bawang.
+> Lutuin nang dahan-dahan hanggang pumula at lumutong ang bawang.
+> Ihalo ang asin sa malamig na kanin at durugin ang mga buo-buo.
+> Ilagay ang kanin sa kawali at haluin para mabalot ng mantikang may bawang.
+> Haluin nang 3 hanggang 5 minuto hanggang uminit.
+> Ihain agad.
+
+@ java-rice | Java Rice | Yellow Seasoned Rice | Kanin | 6 | https://panlasangpinoy.com/java-rice-recipe/
+d: Kanin na kinulayan ng atsuete at luyang dilaw, hinaluan ng margarina. Kapares ng inihaw na manok.
+- kanin 880 | 5 hanggang 6 na tasang kanin
+- atsuete 7 | 1/2 kutsarang atsuete powder
+- luyang_dilaw 1 | 1/4 kutsaritang luyang dilaw
+- margarina 42 | 3 kutsarang margarina
+- bawang 3 | 1 kutsaritang garlic powder
+- sibuyas 1 | 1/2 kutsaritang onion powder
+- asin 3 | 1/2 kutsaritang asin
+> Tunawin ang margarina.
+> Ihalo ang luyang dilaw at atsuete.
+> Ihalo ang garlic powder, onion powder at asin.
+> Ihalo ang timpla sa mainit na kanin hanggang mabalot ang lahat ng butil.
+
+@ longsilog | Longsilog | Longganisa, Garlic Rice and Egg | Kanin | 4 | https://panlasangpinoy.com/how-to-cook-longsilog/
+d: Longganisang hubad, sinangag at piniritong itlog. Mabigat pero masarap na almusal.
+- longganisa 225 | 1/4 kilong longganisang hubad
+- itlog 100 | 2 itlog
+- kanin 640 | 4 na tasang bahaw na kanin
+- bawang 25 | 5 butil ng bawang, dinikdik
+- tubig 120 | 1/2 tasang tubig
+- mantika 40 | 4 na kutsarang mantika (bahagi lang ang naiiwan)
+- asin 2 | asin at paminta, ayon sa panlasa
+> Iprito ang itlog sa 2 kutsarang mainit na mantika at itabi.
+> Lutuin ang longganisa sa natitirang mantika, ibuhos ang tubig, hayaang matuyo at lutuin hanggang maluto.
+> Iprito ang bawang sa natirang mantika hanggang pumula.
+> Ilagay ang kanin, haluin nang mga 3 minuto at timplahan.
+> Ilagay sa plato ang itlog, longganisa at sinangag. Ihain kasama ng maanghang na suka.
+
+@ bangsilog | Bangsilog | Fried Milkfish, Garlic Rice and Egg | Kanin | 2 | https://panlasangpinoy.com/bangsilog-bangus-sinangag-itlog/
+d: Piniritong bangus na walang tinik, sinangag at itlog.
+- bangus 400 | 2 pirasong bangus na walang tinik
+- itlog 100 | 2 itlog
+- harina 25 | 1/2 tasang harina at 1/4 tasang gawgaw (pambalot; bahagi lang ang naiiwan)
+- kanin 800 | 5 tasang bahaw na kanin
+- bawang 40 | 8 butil ng bawang, tinadtad
+- mantika 70 | 1/2 tasang mantika at 3 kutsara pa (bahagi lang ang naiiwan)
+- asin 5 | asin o pampalasa, ayon sa panlasa
+> Timplahan ang bangus at hayaan nang 10 minuto.
+> Iprito ang bawang sa 3 kutsarang mantika hanggang pumula. Magtira para sa ibabaw.
+> Ilagay ang malamig na kanin, haluin at timplahan. Ihalo ang bawang.
+> Iprito ang itlog ayon sa gusto.
+> Ibalot ang isda sa harina (at gawgaw kung meron) at iprito hanggang lumutong.
+> Ilagay sa plato ang kanin, itlog at isda. Ihain kasama ng suka.
+
+@ danggit-silog | Danggit Silog | Fried Dried Rabbitfish, Garlic Rice and Egg | Kanin | 3 | https://panlasangpinoy.com/danggit-silog/
+d: Malutong na danggit mula Cebu, sinangag at itlog.
+- tuyo 90 | 12 pirasong tuyong danggit
+- mantika 40 | 1/2 tasang mantika (bahagi lang ang naiiwan)
+- kanin 480 | 3 tasang sinangag
+- bawang 15 | bawang para sa sinangag
+- itlog 150 | 3 itlog
+> Initin ang mantika sa katamtamang kawali.
+> Iprito ang itlog sa katamtamang apoy habang binubuhusan ng mantika hanggang maluto. Itabi.
+> Iprito nang mabilis ang danggit hanggang lumutong ang dalawang gilid. Patuluin sa papel.
+> Maglagay ng 1 tasang sinangag, 1 itlog at 4 na danggit sa bawat plato.
+> Ihain kasama ng maanghang na suka.
+
+@ filipino-spaghetti | Filipino Spaghetti | Sweet-Style Spaghetti with Hotdogs | Pansit | 8 | https://panlasangpinoy.com/panlasang-pinoy-spaghetti/
+d: Matamis na spaghetti na may giniling, hotdog, banana ketchup at keso. Paborito ng mga bata sa kaarawan.
+- spaghetti 450 | 1/2 kilong spaghetti
+- baboy_giniling 450 | 1/2 kilong giniling na baboy
+- tomato_sauce 450 | 2 maliit na lata ng tomato sauce
+- liver_spread 85 | 1 maliit na lata ng potted meat o liver spread
+- pampalasa_cube 10 | 1 pirasong beef cube
+- banana_ketchup 300 | 1 1/4 tasang banana ketchup
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 5 | 1 kutsaritang tinadtad na bawang
+- asukal 36 | 3 kutsarang asukal
+- hotdog 180 | 4 na hotdog, hiniwa
+- keso 115 | 1 tasang ginadgad na keso
+- tubig 240 | 1 tasang tubig
+- mantika 40 | 3 kutsarang mantika
+- asin 2 | asin at paminta, ayon sa panlasa
+> Lutuin ang spaghetti ayon sa nakasulat sa pakete at itabi.
+> Initin ang mantika at igisa ang sibuyas at bawang.
+> Ilagay ang giniling at lutuin hanggang pumula. Ilagay ang hotdog at potted meat nang 2 minuto.
+> Ibuhos ang tomato sauce, tubig at cube. Takpan at hayaang kumulo sa mahina hanggang katamtamang apoy nang 30 minuto.
+> Ihalo ang banana ketchup at asukal nang 5 hanggang 8 minuto. Timplahan.
+> Ilagay ang spaghetti sa plato, buhusan ng sarsa at budburan ng keso.
+
+@ arroz-valenciana | Arroz a la Valenciana | Filipino Glutinous Rice Paella | Kanin | 6 | https://panlasangpinoy.com/arroz-valenciana/
+d: Kanin na niluto sa gata at sabaw kasama ng manok, chorizo, pasas at gisantes. Pang-Pasko at pang-pista.
+- manok_hita 225 | 1/4 kilong hita ng manok, hiniwa
+- chorizo 120 | 3 chorizo de Bilbao, hiniwa nang pahilis
+- malagkit 100 | 1/2 tasang malagkit
+- bigas 185 | 1 tasang bigas (jasmine)
+- tomato_paste 32 | 2 kutsarang tomato paste
+- bell_pepper 120 | 1 pulang bell pepper, hiniwa nang pahaba
+- pasas 75 | 1/2 tasang pasas
+- gisantes 70 | 1/2 tasang gisantes
+- paminta 2 | 1 kutsaritang paprika at kaunting saffron
+- tubig 480 | 2 tasang sabaw ng manok
+- gata 240 | 1 tasang gata
+- kamatis 100 | 1 kamatis, hiniwa
+- sibuyas 110 | 1 sibuyas, hiniwa
+- bawang 15 | 3 butil ng bawang, dinikdik
+- itlog 150 | 3 nilagang itlog
+- mantika 40 | 3 kutsarang olive oil o mantika
+- asin 2 | asin at paminta, ayon sa panlasa
+> Hugasan nang dalawang beses ang bigas at malagkit at patuluin.
+> Igisa ang bawang, sibuyas at kamatis sa mainit na mantika hanggang lumambot.
+> Ilagay ang manok, saka ang chorizo, at lutuin.
+> Timplahan, saka ibuhos ang sabaw at gata at pakuluan.
+> Ihalo ang bigas at tomato paste. Takpan at hinaan ang apoy.
+> Ilagay ang pasas at gisantes, saka ang bell pepper. Lutuin hanggang maluto ang kanin.
+> Lagyan ng hiniwang nilagang itlog sa ibabaw at ihain.
+
+@ sarciadong-itlog | Sarciadong Itlog | Boiled Eggs in Tomato Sauce | Kanin | 3 | https://panlasangpinoy.com/sarciadong-itlog-recipe/
+d: Nilagang itlog sa sarsang kamatis at bell pepper na may binating itlog. Mura at mabilis.
+- itlog 250 | 4 na nilagang itlog at 1 hilaw na itlog
+- bell_pepper 160 | 1 maliit na pula at 1 maliit na berdeng bell pepper, hiniwa
+- kamatis 200 | 3 kamatis, hiniwa
+- sibuyas 110 | 1 sibuyas, hiniwa
+- sibuyas_dahon 25 | 1/4 tasang tinadtad na dahon ng sibuyas
+- bawang 10 | 2 butil ng bawang, tinadtad
+- perehil 4 | 1 kutsarang tinadtad na perehil
+- tubig 360 | 1 1/2 tasang sabaw ng manok o gulay
+- patis 30 | 2 kutsarang patis
+- paminta 0.3 | 1/8 kutsaritang paminta
+- mantika 27 | 2 kutsarang mantika
+> Initin ang mantika sa kawali.
+> Igisa ang sibuyas, bawang, kamatis at bell pepper nang 3 hanggang 5 minuto.
+> Ibuhos ang sabaw at pakuluan.
+> Ilagay ang patis at paminta.
+> Ibuhos ang binating itlog, haluin at lutuin nang 3 minuto.
+> Ilagay ang dahon ng sibuyas at nilagang itlog. Lutuin nang 2 minuto at budburan ng perehil.

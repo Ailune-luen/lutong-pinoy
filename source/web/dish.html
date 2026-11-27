@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lutong Pinoy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./">Lutong <span>Pinoy</span></a>
+  <nav><a href="./">Mga Luto</a><a href="api.html">API</a></nav>
+</div></header>
+
+<main class="wrap" id="main"><p>Naglo-load...</p></main>
+
+<script>
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TAGS = {sodium: 'Low Sodium', sugar: 'Low Sugar', protein: 'High Protein', fiber: 'High Fiber', fat: 'Low Fat', calorie: 'Low Calorie'};
+const ALLERGENS = {fish: 'isda', shellfish: 'hipon/alimango', mollusk: 'tahong/pusit', egg: 'itlog', milk: 'gatas',
+                   soy: 'soya', wheat: 'trigo', peanut: 'mani', sesame: 'linga', treenut: 'kasuy'};
+const slug = (new URLSearchParams(location.search).get('d') || '').replace(/[^a-z0-9-]/g, '');
+const main = document.getElementById('main');
+
+fetch('api/dishes/' + slug + '.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
+  document.title = d.name + ' | Lutong Pinoy';
+  const n = d.nutrition;
+  main.innerHTML = `
+  <div class="dish-head">
+    <h1>${esc(d.name)}</h1>
+    <p class="lead">${esc(d.english)} · ${esc(d.category)} · ${d.servings} na hain</p>
+    <p>${esc(d.description)}</p>
+    ${d.health_tags.map(t => `<span class="pill">${esc(TAGS[t])}</span>`).join('')}
+    ${d.allergens.length ? `<span class="pill warn">May ${esc(d.allergens.map(a => ALLERGENS[a] || a).join(', '))}</span>` : ''}
+  </div>
+  <h2>Nutrisyon bawat hain (tantiya)</h2>
+  <div class="nutri">
+    <div><b>${n.kcal}</b><span>kcal</span></div><div><b>${n.protein} g</b><span>protina</span></div>
+    <div><b>${n.carbs} g</b><span>carbs</span></div><div><b>${n.fat} g</b><span>taba</span></div>
+    <div><b>${n.fiber} g</b><span>fiber</span></div><div><b>${n.sugar} g</b><span>asukal</span></div>
+    <div><b>${n.sodium} mg</b><span>sodium</span></div>
+  </div>
+  <div class="cols">
+    <section><h2>Mga Sangkap</h2><ul class="ing">${d.ingredients.map(i => `<li>${esc(i.text)}</li>`).join('')}</ul></section>
+    <section><h2>Paraan ng Pagluto</h2><ol class="steps">${d.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></section>
+  </div>
+  <p class="note">Batay sa resipe mula sa <a href="${esc(d.source)}" rel="noopener">${esc(new URL(d.source).hostname)}</a>.
+  Isinulat muli sa simpleng Tagalog. Ang nutrisyon ay tantiya mula sa timbang ng sangkap.</p>
+  <p><a class="btn" href="./">Bumalik sa lahat ng luto</a></p>`;
+}).catch(() => { main.innerHTML = '<h1>Walang nahanap</h1><p><a href="./">Bumalik sa lahat ng luto</a></p>'; });
+</script>
+</body>
+</html>

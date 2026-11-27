@@ -1,0 +1,240 @@
+# Nutrition per 100 g of the ingredient as used (edible part), based on USDA FoodData Central
+# and Philippine Food Composition Table values, rounded. These are estimates for home cooking.
+# allergens: fish, shellfish, mollusk, egg, milk, soy, wheat, peanut, sesame, treenut
+# meat: pork, beef, chicken, goat, duck (for people who avoid a meat)
+key,english,kcal,protein,carbs,fat,fiber,sugar,sodium,allergens,meat
+tubig,water (or other ingredient with no calories),0,0,0,0,0,0,0,,
+dahon_saging,banana leaf (wrapper only),0,0,0,0,0,0,0,,
+laurel,bay leaf,313,7.6,75,8.4,26,0,23,,
+pandan,pandan leaf,0,0,0,0,0,0,0,,
+baboy_liempo,pork belly,518,9.3,0,53,0,0,32,,pork
+baboy_kasim,pork shoulder,236,17,0,18,0,0,65,,pork
+baboy_laman,lean pork,143,21,0,6,0,0,50,,pork
+baboy_giniling,ground pork,263,16.9,0,21,0,0,56,,pork
+baboy_pata,pork leg (pata),230,19,0,17,0,0,60,,pork
+baboy_tadyang,pork ribs,277,15.5,0,23.4,0,0,81,,pork
+baboy_buto,pork bones for broth (meat part),150,15,0,10,0,0,60,,pork
+atay_baboy,pork liver,134,21,2.5,3.7,0,0,87,,pork
+dugo_baboy,pork blood,80,17.5,0.1,0.1,0,0,250,,pork
+bituka_baboy,pork intestines,182,7.6,0,16.6,0,0,24,,pork
+tenga_baboy,pork ears and face (maskara),166,22.5,0.6,10.8,0,0,184,,pork
+lamang_loob_baboy,pork lungs and heart,100,16,0.7,3.5,0,0,80,,pork
+chorizo,chorizo de Bilbao,455,24,2,38,0,1,1235,,pork
+longganisa,longganisa (sweet pork sausage),350,15,12,26,0,10,850,,pork
+hotdog,hotdog,290,10.3,4.2,26,0,1.5,1000,,pork
+luncheon_meat,luncheon meat,315,13.4,4.6,26.6,0,1,1369,,pork
+hamon,ham,145,21,1.5,5.5,0,0,1200,,pork
+bacon,bacon,458,11.6,0.7,45,0,0,751,,pork
+chicharon,pork rinds (chicharon),544,61,0,31,0,0,1818,,pork
+liver_spread,liver spread,290,12,6,24,0,1,700,,pork
+mantika_baboy,lard,902,0,0,100,0,0,0,,pork
+baka_laman,lean beef,160,22,0,7.5,0,0,55,,beef
+baka_kenchi,beef shank (bulalo),175,20,0,10,0,0,60,,beef
+baka_giniling,ground beef,254,17.2,0,20,0,0,66,,beef
+baka_buntot,oxtail,262,20,0,20,0,0,70,,beef
+baka_tadyang,beef ribs,291,16.3,0,24.8,0,0,54,,beef
+tuwalya,beef tripe,85,12,0,3.7,0,0,97,,beef
+dila_baka,beef tongue,224,14.9,3.7,16,0,0,69,,beef
+lamang_loob_baka,beef innards,100,16,1,3.5,0,0,90,,beef
+corned_beef,corned beef (canned),250,27.1,0,14.9,0,0,897,,beef
+kambing,goat meat,109,20.6,0,2.3,0,0,82,,goat
+manok,chicken (with skin),215,18.6,0,15.1,0,0,70,,chicken
+manok_pitso,chicken breast (no skin),120,22.5,0,2.6,0,0,45,,chicken
+manok_hita,chicken thigh,211,17,0,15.5,0,0,80,,chicken
+manok_pakpak,chicken wings,222,18.3,0,16,0,0,73,,chicken
+manok_paa,chicken feet,215,19.4,0.2,14.6,0,0,67,,chicken
+atay_manok,chicken liver,119,16.9,0.7,4.8,0,0,71,,chicken
+balunbalunan,chicken gizzard,94,17.7,0,2.1,0,0,69,,chicken
+bituka_manok,chicken intestines,150,12,0,11,0,0,60,,chicken
+itik,duck,337,11.5,0,32,0,0,63,,duck
+itlog,chicken egg,143,12.6,0.7,9.5,0,0.4,142,egg,
+itlog_pugo,quail egg,158,13,0.4,11.1,0,0.4,141,egg,
+itlog_pato,duck egg,185,12.8,1.5,13.8,0,0.9,146,egg,
+balut,balut (duck egg),188,13.7,1.2,14.2,0,0.6,150,egg,duck
+itlog_maalat,salted egg,190,13,1.5,14.5,0,0,2000,egg,
+bangus,milkfish (bangus),148,20.5,0,6.7,0,0,72,fish,
+tilapia,tilapia,96,20.1,0,1.7,0,0,52,fish,
+galunggong,round scad (galunggong),120,20,0,4,0,0,80,fish,
+isda,white fish (lapu-lapu or maya-maya),92,20,0,1,0,0,60,fish,
+tanigue,Spanish mackerel (tanigue),139,19.3,0,6.3,0,0,59,fish,
+tuna,tuna,144,23,0,5,0,0,40,fish,
+hito,catfish (hito),105,16.4,0,2.8,0,0,43,fish,
+dalag,mudfish (dalag),97,19,0,2,0,0,60,fish,
+dilis,dried anchovies (dilis),300,60,0,5,0,0,2800,fish,
+tuyo,dried salted fish (tuyo),295,60,0,5,0,0,6000,fish,
+tinapa,smoked fish (tinapa),217,24,0,13,0,0,900,fish,
+sardinas_lata,canned sardines in tomato sauce,186,16.4,1.5,10.5,0,0.5,414,fish,
+tuna_lata,canned tuna in water,116,25.5,0,0.8,0,0,338,fish,
+hipon,shrimp,85,20,0.9,0.5,0,0,120,shellfish,
+alamang,small shrimp (alamang),85,18,1,1,0,0,600,shellfish,
+alimasag,crab,87,18,0,1.1,0,0,293,shellfish,
+pusit,squid,92,15.6,3.1,1.4,0,0,44,mollusk,
+tahong,mussels (tahong),86,11.9,3.7,2.2,0,0,286,shellfish,
+halaan,clams (halaan),86,14.7,3.6,1,0,0,600,shellfish,
+talaba,oysters (talaba),68,7,3.9,2.5,0,0,211,shellfish,
+bagoong_alamang,shrimp paste (bagoong alamang),150,18,6,5,0,3,7500,shellfish,
+bagoong_isda,fish paste (bagoong isda),150,17,2,7,0,0,7000,fish,
+patis,fish sauce (patis),35,5,3.6,0,0,3.6,7851,fish,
+fishball,fishball,140,8,18,4,0,4,600,fish wheat,
+kikiam,kikiam,200,9,20,9,0,3,700,wheat,pork
+tokwa,firm tofu (tokwa),144,15.8,2.8,8.7,2.3,0.6,14,soy,
+taho,silken tofu (taho),55,4.8,2,2.7,0.2,0.7,5,soy,
+sibuyas,onion,40,1.1,9.3,0.1,1.7,4.2,4,,
+sibuyas_dahon,green onion,32,1.8,7.3,0.2,2.6,2.3,16,,
+bawang,garlic,149,6.4,33,0.5,2.1,1,17,,
+luya,ginger,80,1.8,18,0.8,2,1.7,13,,
+luyang_dilaw,turmeric (luyang dilaw),312,9.7,67,3.3,22.7,3.2,27,,
+tanglad,lemongrass (tanglad),99,1.8,25,0.5,0,0,6,,
+kamatis,tomato,18,0.9,3.9,0.2,1.2,2.6,5,,
+siling_haba,green finger chili (siling haba),40,2,9.5,0.2,1.5,5.1,7,,
+siling_labuyo,bird's eye chili (siling labuyo),40,2,9.5,0.2,1.5,5.1,7,,
+bell_pepper,bell pepper,31,1,6,0.3,2.1,4.2,4,,
+kalamansi,calamansi juice,25,0.4,7,0.1,0.3,2.5,2,,
+talong,eggplant (talong),25,1,5.9,0.2,3,3.5,2,,
+ampalaya,bitter gourd (ampalaya),17,1,3.7,0.2,2.8,0,5,,
+kalabasa,squash (kalabasa),26,1,6.5,0.1,0.5,2.8,1,,
+sitaw,string beans (sitaw),47,2.8,8.4,0.4,3.6,2,4,,
+okra,okra,33,1.9,7.5,0.2,3.2,1.5,7,,
+kangkong,water spinach (kangkong),19,2.6,3.1,0.2,2.1,0,113,,
+pechay,pechay (bok choy),13,1.5,2.2,0.2,1,1.2,65,,
+pechay_baguio,napa cabbage (pechay Baguio),16,1.2,3.2,0.2,1.2,1.4,9,,
+repolyo,cabbage (repolyo),25,1.3,5.8,0.1,2.5,3.2,18,,
+malunggay,moringa leaves (malunggay),64,9.4,8.3,1.4,2,0,9,,
+dahon_sili,chili leaves (dahon ng sili),30,3,5,0.5,2,0,10,,
+papaya_hilaw,green papaya,30,0.6,7,0.1,1.8,2,5,,
+papaya_hinog,ripe papaya,43,0.5,10.8,0.3,1.7,7.8,8,,
+sayote,chayote (sayote),19,0.8,4.5,0.1,1.7,1.7,2,,
+sayote_talbos,chayote tops (talbos ng sayote),30,3,5,0.4,2.5,0,4,,
+upo,bottle gourd (upo),14,0.6,3.4,0,0.5,0,2,,
+patola,sponge gourd (patola),20,1.2,4.4,0.2,1.1,0,3,,
+labanos,radish (labanos),18,0.6,4.1,0.1,1.6,2.5,21,,
+gabi,taro root (gabi),112,1.5,26.5,0.2,4.1,0.4,11,,
+dahon_gabi,dried taro leaves (dahon ng gabi),280,16,48,4,20,5,30,,
+kamote,sweet potato (kamote),86,1.6,20.1,0.1,3,4.2,55,,
+talbos_kamote,sweet potato tops (talbos ng kamote),42,2.5,8.8,0.5,5.3,0,6,,
+patatas,potato,77,2,17.5,0.1,2.2,0.8,6,,
+karot,carrot,41,0.9,9.6,0.2,2.8,4.7,69,,
+sitsaro,snow peas (sitsaro),42,2.8,7.6,0.2,2.6,4,4,,
+baguio_beans,green beans (Baguio beans),31,1.8,7,0.2,2.7,3.3,6,,
+mais,corn kernels,86,3.3,19,1.4,2.7,6.3,15,,
+mais_lata,cream-style corn (canned),72,1.7,18,0.4,1.2,3.2,261,,
+togue,mung bean sprouts (togue),30,3,5.9,0.2,1.8,4.1,6,,
+monggo,dried mung beans (monggo),347,23.9,62.6,1.2,16.3,6.6,15,,
+kadyos,dried pigeon peas (kadyos),343,21.7,62.8,1.5,15,0,17,,
+tausi,fermented black beans (tausi),250,18,30,8,8,2,5000,soy,
+garbanzos,chickpeas (cooked),164,8.9,27.4,2.6,7.6,4.8,7,,
+pulang_beans,red kidney beans (cooked),127,8.7,22.8,0.5,6.4,0.3,2,,
+batong,white beans (cooked),139,9.7,25.1,0.4,6.3,0.3,6,,
+gisantes,green peas,81,5.4,14.5,0.4,5.1,5.7,5,,
+langka_hilaw,unripe jackfruit (langkang hilaw),60,1.7,13,0.3,2.5,1,2,,
+langka_hinog,ripe jackfruit,95,1.7,23.3,0.6,1.5,19,2,,
+puso_saging,banana blossom (puso ng saging),51,1.6,9.9,0.6,5.7,1,4,,
+ubod,heart of palm (ubod),30,2.5,4.6,0.6,2.4,0,30,,
+labong,bamboo shoots (labong),27,2.6,5.2,0.3,2.2,3,4,,
+saluyot,jute leaves (saluyot),34,4.5,5.8,0.3,2,0,8,,
+alugbati,Malabar spinach (alugbati),19,1.8,3.4,0.3,1.5,0,24,,
+kulitis,amaranth leaves (kulitis),23,2.5,4,0.3,2.1,0,20,,
+pako,fiddlehead fern (pako),34,4.6,5.5,0.4,2,0,1,,
+mustasa,mustard greens (mustasa),27,2.9,4.7,0.4,3.2,1.3,20,,
+letsugas,lettuce,15,1.4,2.9,0.2,1.3,0.8,28,,
+pipino,cucumber,15,0.7,3.6,0.1,0.5,1.7,2,,
+lato,sea grapes (lato) or seaweed,15,0.5,3,0.1,1,0,300,,
+kabute,mushrooms,22,3.1,3.3,0.3,1,2,5,,
+mangga_hilaw,green mango,55,0.7,13,0.3,1.8,7,1,,
+mangga_hinog,ripe mango,60,0.8,15,0.4,1.6,13.7,1,,
+saging_saba,saba banana,122,1.3,31.9,0.4,2.3,15,4,,
+saging,ripe banana (lakatan),89,1.1,22.8,0.3,2.6,12.2,1,,
+pinya,pineapple,50,0.5,13.1,0.1,1.4,9.9,1,,
+pinya_lata,pineapple chunks in syrup,78,0.4,20,0.1,0.8,19,1,,
+fruit_cocktail,fruit cocktail in syrup,73,0.4,19,0.1,1,17,6,,
+kamias,kamias (bilimbi) or batwan,25,0.6,5,0.3,1.4,1.5,1,,
+sampalok,tamarind (sampalok),239,2.8,62.5,0.6,5.1,57,28,,
+pasas,raisins,299,3.1,79,0.5,3.7,59,11,,
+buko,young coconut meat (buko),120,1.5,6,10,3,3,15,,
+buko_tubig,coconut water,19,0.7,3.7,0.2,1.1,2.6,105,,
+niyog,grated mature coconut,354,3.3,15.2,33.5,9,6.2,20,,
+gata,coconut milk (gata),230,2.3,5.5,23.8,2.2,3.3,15,,
+kakang_gata,coconut cream (kakang gata),330,3.6,6.7,34.7,2.2,4,4,,
+ube,purple yam (ube),118,1.5,27.9,0.2,4.1,0.5,9,,
+kamoteng_kahoy,cassava (kamoteng kahoy),160,1.4,38.1,0.3,1.8,1.7,14,,
+sago,tapioca pearls (sago),358,0.2,88.7,0,0.9,3.4,1,,
+gulaman,agar bars (gulaman),306,6.2,80.9,0.3,7.7,2.3,102,,
+nata_de_coco,nata de coco in syrup,105,0,26,0,1,20,10,,
+kaong,kaong (palm fruit) in syrup,100,0,25,0,1,20,10,,
+pinipig,pinipig (pounded rice),370,7,80,1,2,0,5,,
+mani,peanuts (mani),567,25.8,16.1,49.2,8.5,4.7,18,peanut,
+peanut_butter,peanut butter,588,25,20,50,6,9,459,peanut,
+linga,sesame seeds (linga),573,17.7,23.5,49.7,11.8,0.3,11,sesame,
+kasuy,cashew nuts (kasoy),553,18,30,44,3.3,6,12,treenut,
+keso,processed cheese,375,18,7,31,0,4,1500,milk,
+kesong_puti,white cheese (kesong puti),260,17,3,20,0,1,800,milk,
+gatas_evap,evaporated milk,134,6.8,10,7.6,0,10,106,milk,
+gatas_kondensada,condensed milk,321,7.9,54.4,8.7,0,54.4,127,milk,
+gatas,fresh milk,61,3.2,4.8,3.3,0,5,43,milk,
+gatas_pulbos,powdered milk,496,26.3,38.4,26.7,0,38.4,371,milk,
+mantikilya,butter,717,0.9,0.1,81,0,0.1,643,milk,
+margarina,margarine,717,0.2,0.7,80,0,0,700,,
+mayonesa,mayonnaise,680,1,0.6,75,0,0.6,635,egg,
+cream,all-purpose cream,250,2.5,4,25,0,4,40,milk,
+cream_cheese,cream cheese,342,6,4,34,0,3.2,321,milk,
+bigas,uncooked white rice,365,7.1,80,0.7,1.3,0.1,5,,
+kanin,cooked white rice,130,2.7,28.2,0.3,0.4,0.1,1,,
+kanin_brown,cooked brown rice,123,2.7,25.6,1,1.6,0.2,4,,
+malagkit,uncooked glutinous rice (malagkit),370,6.8,81.7,0.6,2.8,0.1,7,,
+galapong,rice flour (galapong),366,6,80,1.4,2.4,0.1,0,,
+harina_malagkit,glutinous rice flour,370,6.5,80,1,2,0.1,0,,
+harina,all-purpose flour,364,10.3,76.3,1,2.7,0.3,2,wheat,
+gawgaw,cornstarch (gawgaw),381,0.3,91.3,0.1,0.9,0,9,,
+baking_powder,baking powder,53,0,28,0,0.2,0,10600,,
+lebadura,yeast,325,40,41,7.6,27,0,51,,
+pandesal,pandesal,290,9,53,4.8,2.3,6,480,wheat,
+tinapay,white bread,265,9,49,3.3,2.7,5,490,wheat,
+bihon,rice noodles (bihon),364,6,80,0.6,1.6,0.1,182,,
+canton,dried flour noodles (pancit canton),384,14.2,71.3,4.4,3.3,1.9,21,wheat egg,
+miki,fresh egg noodles (miki),280,9,55,2.5,2,1,350,wheat egg,
+sotanghon,glass noodles (sotanghon),351,0.2,86,0.1,0.5,0,10,,
+misua,wheat vermicelli (misua),350,10,72,1.5,2.5,1,1500,wheat,
+spaghetti,spaghetti or macaroni (dry),371,13,74.7,1.5,3.2,2.7,6,wheat,
+lumpia_wrapper,spring roll wrapper,290,8,58,2,1.5,0,500,wheat,
+wonton_wrapper,wonton or siomai wrapper,291,9.8,57.9,1.5,1.8,0,572,wheat egg,
+breadcrumbs,breadcrumbs,395,13,72,5.3,4.5,6,732,wheat,
+graham,graham crackers,430,6.7,77,10.6,3.4,24,450,wheat,
+toyo,soy sauce (toyo),53,8.1,4.9,0.6,0.8,0.4,5493,soy wheat,
+suka,vinegar (suka),21,0,0.9,0,0,0,2,,
+asin,salt,0,0,0,0,0,0,38758,,
+paminta,black pepper,251,10.4,64,3.3,25,0.6,20,,
+asukal,white sugar,387,0,100,0,0,100,1,,
+asukal_pula,brown sugar or muscovado,380,0.1,98,0,0,97,28,,
+panutsa,panutsa (sugarcane block),380,0.4,95,0.1,0,90,30,,
+mantika,cooking oil,884,0,0,100,0,0,0,,
+oyster_sauce,oyster sauce,51,1.4,11,0.3,0.3,0,2733,shellfish,
+banana_ketchup,banana ketchup,110,0.3,27,0.1,0.4,22,950,,
+tomato_sauce,tomato sauce,24,1.2,5.3,0.3,1.5,3.6,474,,
+tomato_paste,tomato paste,82,4.3,18.9,0.5,4.1,12.2,59,,
+pampalasa_cube,broth cube,200,10,20,10,0,5,20000,,
+atsuete,annatto seeds (atsuete),0,0,0,0,0,0,0,,
+miso,miso,198,12,26,6,5.4,6.2,3728,soy,
+tablea,cacao tablea,520,13,30,45,16,1,24,,
+kape,coffee (brewed),1,0.1,0,0,0,0,2,,
+vanilla,vanilla,288,0.1,12.7,0.1,0,12.7,9,,
+sigarilyas,winged beans (sigarilyas),49,6.9,4.3,0.9,2.5,1,4,,
+hibi,small dried shrimp (hibi),265,56,2,3,0,0,3000,shellfish,
+perehil,parsley,36,3,6.3,0.8,3.3,0.9,56,,
+bulaklak_kalabasa,squash blossoms,15,1,3.3,0.1,0.9,0,5,,
+spinach,spinach,23,2.9,3.6,0.4,2.2,0.4,79,,
+singkamas,jicama (singkamas),38,0.7,8.8,0.1,4.9,1.8,4,,
+kintsay,celery (kintsay),16,0.7,3,0.2,1.6,1.3,80,,
+dahon_sampalok,young tamarind leaves,40,3,8,0.5,2,0,5,,
+manok_giniling,ground chicken,143,17.4,0,8.1,0,0,60,,chicken
+pie_crust,pie crust,500,6,55,29,1.5,4,450,wheat milk,
+pickle_relish,sweet pickle relish,130,0.4,35,0.5,1,29,800,,
+olibo,green olives,145,1,3.8,15,3.3,0.5,1556,,
+balat_kambing,goat skin (boiled),160,25,0,7,0,0,80,,goat
+bayabas,guava (bayabas),68,2.6,14.3,1,5.4,8.9,2,,
+mackerel_lata,canned mackerel,156,23.2,0,6.3,0,0,379,fish,
+pork_floss,pork floss,420,35,30,15,0,20,1500,soy wheat,pork
+red_bean_paste,sweet red bean paste,240,5,52,1,5,40,5,,
+lechon_sauce,lechon (liver) sauce,160,2,30,4,1,25,800,wheat,pork
+puso_manok,chicken heart,153,15.6,0.7,9.3,0,0,74,,chicken
+curry_powder,curry powder,325,14,58,14,53,2.8,52,,
+cauliflower,cauliflower,25,1.9,5,0.3,2,1.9,30,,

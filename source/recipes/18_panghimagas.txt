@@ -1,0 +1,226 @@
+@ cassava-cake | Cassava Cake | Baked Cassava Cake with Custard Topping | Kakanin | 12 | https://panlasangpinoy.com/filipino-food-dessert-holiday-cassava-cake-recipe/
+d: Kamoteng kahoy na hinaluan ng gata, gatas at itlog, niluto sa oven at nilagyan ng malapot na custard at keso.
+- kamoteng_kahoy 900 | 1 kilong kinudkod na kamoteng kahoy
+- gata 960 | 4 na tasang gata (2 sa halo, 2 sa ibabaw)
+- gatas_evap 170 | 1 maliit na lata ng evaporated milk
+- itlog 150 | 3 itlog
+- mantikilya 55 | 1/4 tasang tinunaw na mantikilya
+- keso 55 | 8 kutsarang ginadgad na keso (6 sa halo, 2 sa ibabaw)
+- gatas_kondensada 300 | 1 tasang gatas na kondensada (1/2 sa halo, 1/2 sa ibabaw)
+- asukal 200 | 14 na kutsarang asukal at 2 kutsara pa
+- harina 16 | 2 kutsarang harina
+> Paghaluin ang mga sangkap ng halo, ibuhos ang gata at haluin muli.
+> Pahiran ng mantika ang lalagyan, ibuhos ang halo at lutuin sa oven sa 175°C nang 1 oras.
+> Lutuin sa kaserola ang mga sangkap ng pang-ibabaw habang hinahalo nang mga 10 minuto hanggang lumapot.
+> Ikalat ang pang-ibabaw sa nalutong cake.
+> Pahiran ng puti ng itlog.
+> Lutuin sa itaas na init ng oven hanggang pumula nang bahagya, saka budburan ng keso.
+
+@ cassava-cake-na-pinasingawan | Pinasingawang Cassava Cake | Steamed Cassava Cake | Kakanin | 8 | https://panlasangpinoy.com/steamed-cassava-cake/
+d: Cassava cake na pinasingawan sa halip na niluto sa oven. Hindi na kailangan ng oven.
+- kamoteng_kahoy 680 | 3/4 kilong kinudkod na kamoteng kahoy
+- gata 240 | 1 tasang gata
+- gatas_kondensada 395 | 1 lata ng gatas na kondensada
+- itlog 100 | 2 itlog
+- mantikilya 85 | 6 na kutsarang tinunaw na mantikilya
+- keso 55 | 1/2 tasang ginadgad na keso
+- tubig 1200 | 5 tasang tubig (pampasingaw)
+> Pakuluan ang tubig na pampasingaw.
+> Batihin ang kamoteng kahoy, gata, mantikilya, itlog at gatas na kondensada.
+> Ibuhos sa mga hulmahan, ilagay sa pasingawan at pasingawan nang 45 minuto.
+> Palamigin at alisin sa hulmahan.
+> Lagyan ng ginadgad na keso sa ibabaw at ihain.
+
+@ sapin-sapin | Sapin-Sapin | Layered Sticky Rice Cake | Kakanin | 10 | https://panlasangpinoy.com/sapin-sapin-recipe/
+d: Makulay na patong-patong na kakanin na may ube, langka at gata, nilagyan ng latik.
+- harina_malagkit 300 | 2 tasang harina ng malagkit
+- gata 960 | 4 na tasang gata
+- asukal 200 | 1 tasang asukal
+- gatas_kondensada 200 | 1/2 lata ng gatas na kondensada
+- langka_hinog 75 | 1/2 tasang hinog na langka
+- ube 180 | 3/4 tasang dinurog na ube
+- vanilla 3 | 1/2 kutsaritang vanilla at 1/4 kutsaritang ube extract
+- mantika 14 | 1 kutsarang mantika o langis ng niyog
+- kakang_gata 30 | 1/4 tasang latik
+- dahon_saging 0 | dahon ng saging, pang-sapin
+> Paghaluin ang harina at asukal, saka ihalo ang gata, gatas na kondensada at vanilla hanggang makinis.
+> Hatiin ang halo sa tatlong bahagi.
+> Lagyan ng ube ang isa (kulay ube), ng hinimay na langka ang isa (dilaw), at iwanang puti ang isa.
+> Pasingawan nang paisa-isa ang bawat patong sa lalagyang may mantika: ube, saka puti, saka dilaw, hanggang mabuo ang bawat isa.
+> Baligtarin sa dahon ng saging na may mantika, nakaharap ang ube, at budburan ng latik.
+
+@ maja-blanca | Maja Blanca | Coconut Corn Pudding | Kakanin | 8 | https://panlasangpinoy.com/maja-blanca-recipe/
+d: Malambot at matamis na kakanin na gawa sa gata, gawgaw at mais. Pang-pista at pang-Pasko.
+- gata 960 | 4 na tasang gata
+- gawgaw 95 | 3/4 tasang gawgaw
+- gatas_kondensada 395 | 1 lata ng gatas na kondensada
+- gatas 180 | 3/4 tasang sariwang gatas
+- asukal 150 | 3/4 tasang asukal
+- mais 425 | 1 lata ng matamis na buong mais
+- niyog 25 | 5 kutsarang tinostang niyog
+> Pakuluan ang gata.
+> Ihalo ang asukal, gatas na kondensada at mais. Hayaang kumulo nang mga 8 minuto.
+> Tunawin ang gawgaw sa sariwang gatas at ibuhos sa kaserola.
+> Haluin nang tuloy-tuloy hanggang lumapot.
+> Ilipat sa bandehado, patagin at palamigin sa ref nang hindi bababa sa 1 oras.
+> Budburan ng tinostang niyog o latik.
+
+@ ube-halaya | Ube Halaya | Purple Yam Jam | Panghimagas | 8 | https://panlasangpinoy.com/simple-ube-halaya-recipe/
+d: Matamis at malapot na halayang ube na niluto sa gata.
+- ube 450 | 1/2 kilong kinudkod na ube
+- gata 480 | 2 tasang gata
+- asukal 150 | 3/4 tasang asukal
+- mantika 5 | 1 kutsaritang mantika
+> Pakuluan ang gata.
+> Tunawin ang asukal.
+> Ilagay ang ube at haluin sa mahina hanggang katamtamang apoy nang 20 hanggang 30 minuto hanggang lumapot.
+> Pahiran ng mantika ang hulmahan at ilagay ang halaya.
+> Palamigin, saka ihain o takpan at ilagay sa ref.
+
+@ leche-flan | Leche Flan | Caramel Custard | Panghimagas | 6 | https://panlasangpinoy.com/leche-flan/
+d: Makinis na custard na gawa sa pula ng itlog at gatas, may karamelo sa ibabaw. Hari ng panghimagas sa handaan.
+- itlog 170 | 10 pula ng itlog
+- gatas_kondensada 395 | 1 lata ng gatas na kondensada
+- gatas_evap 240 | 1 tasang sariwa o evaporated milk
+- asukal 200 | 1 tasang asukal (karamelo)
+- vanilla 5 | 1 kutsaritang vanilla
+> Pula lang ng itlog ang gamitin. Batihin hanggang makinis.
+> Ihalo ang gatas na kondensada, saka ang gatas at vanilla.
+> Tunawin ang asukal sa llanera sa mahinang apoy hanggang maging mapusyaw na kayumangging karamelo. Ikalat nang pantay.
+> Ibuhos ang halo sa ibabaw ng karamelo at takpan ng foil.
+> Pasingawan nang 30 hanggang 35 minuto, palamigin at ilagay sa ref.
+
+@ yema | Yema | Condensed Milk Candy with Peanuts | Panghimagas | 10 | https://panlasangpinoy.com/yema-recipe/
+d: Malambot na kendi na gawa sa gatas na kondensada at mani, binalot sa selopeyn.
+- gatas_kondensada 790 | 2 lata ng gatas na kondensada
+- mani 27 | 3 kutsarang tinadtad na inihaw na mani
+> Tadtarin ang mani at itabi.
+> Pakuluan ang gatas na kondensada sa katamtamang apoy habang hinahalo nang 10 minuto.
+> Hinaan ang apoy, ilagay ang mani at haluin nang mga 10 minuto pa hanggang maging parang masa.
+> Ilipat sa mangkok.
+> Balutin nang pa-isa-isa sa selopeyn at palamigin.
+> Ilagay sa ref at kainin sa loob ng ilang araw.
+
+@ polvoron | Polvoron | Toasted Flour and Milk Candy | Panghimagas | 16 | https://panlasangpinoy.com/dessert-candy-polvoron-recipe/
+d: Durog-durog na kendi na gawa sa tinostang harina, gatas na pulbos, asukal at mantikilya, may pinipig.
+- harina 500 | 4 na tasang harina
+- gatas_pulbos 240 | 2 tasang gatas na pulbos
+- pinipig 60 | 3/4 tasang dinurog na pinipig
+- mantikilya 255 | 1 1/8 tasang malambot na mantikilya
+- asukal 300 | 1 1/2 tasang asukal
+> Tostahin ang harina sa kawali habang hinahalo hanggang mapusyaw na kayumanggi at bumango.
+> Palamigin nang mga 20 minuto at ilipat sa mangkok.
+> Ihalo ang gatas na pulbos, saka ang asukal.
+> Ihalo ang pinipig.
+> Ihalo ang mantikilya at hayaan nang hindi bababa sa 10 minuto.
+> Hulmahin at balutin nang paisa-isa.
+
+@ halo-halo | Halo-Halo | Shaved Ice Dessert with Mixed Sweets | Panghimagas | 4 | https://panlasangpinoy.com/halo-halo/
+d: Dinurog na yelo na may iba't ibang matamis, gatas, leche flan at ube halaya. Pinakasikat na pampalamig ng Pilipino. Ang dami ng bawat sahog ay tinantiya para sa 4 na baso.
+- kaong 60 | 4 na kutsarang kaong
+- pulang_beans 80 | 4 na kutsarang nilagang red beans
+- pinipig 20 | 4 na kutsarang pinipig
+- nata_de_coco 60 | 4 na kutsarang nata de coco
+- langka_hinog 60 | 4 na kutsarang hinog na langka
+- gulaman 4 | 4 na kutsarang may-kulay na gulaman
+- sago 20 | 4 na kutsarang lutong sago
+- saging_saba 80 | 4 na kutsarang minatamis na saging
+- buko 60 | 4 na kutsarang macapuno
+- asukal 20 | ilang kutsaritang asukal
+- tubig 800 | dinurog na yelo
+- itlog 40 | 4 na maliit na hiwa ng leche flan
+- ube 80 | 4 na kutsarang ube halaya
+- gatas_evap 240 | evaporated milk
+> Ilagay ang mga sahog sa mataas na baso kasama ng kaunting asukal.
+> Punuin ng dinurog na yelo.
+> Lagyan sa ibabaw ng leche flan at ube halaya, at ice cream kung gusto.
+> Buhusan ng evaporated milk.
+> Haluin nang marahan bago kainin.
+
+@ buko-pandan | Buko Pandan | Young Coconut and Pandan Jelly Dessert | Panghimagas | 6 | https://panlasangpinoy.com/buko-pandan-dessert-recipe/
+d: Buko at gulamang pandan sa matamis na cream. Malamig na panghimagas sa handaan.
+- buko 570 | 1/2 kilong hinimay na buko
+- cream 250 | 1 pakete (250 ml) ng all-purpose cream
+- gatas_kondensada 190 | 150 ml na gatas na kondensada
+- sago 20 | 1/2 tasang lutong sago (hindi kailangan)
+- tubig 480 | 2 tasang tubig
+- gulaman 85 | 85 gramong gulaman o gelatin
+- pandan 0 | 1/4 kilong dahon ng pandan
+- asukal 50 | 1/4 tasang asukal
+- vanilla 2 | 1/2 kutsaritang buko-pandan flavoring
+> Pakuluan ang pandan sa tubig nang 15 minuto, saka alisin ang dahon.
+> Tunawin ang asukal, gulaman at flavoring.
+> Ibuhos sa hulmahan at palamigin hanggang mabuo.
+> Paghaluin ang buko, gatas na kondensada, cream at sago. Palamigin hanggang lumapot.
+> Hiwain nang pa-kuwadrado ang gulaman at ihalo sa creamy na halo.
+> Ihain sa tasa o plato.
+
+@ buko-salad | Buko Salad | Young Coconut Fruit Salad | Panghimagas | 10 | https://panlasangpinoy.com/buko-salad/
+d: Buko, kaong, nata de coco at fruit cocktail sa gatas na kondensada at cream. Pang-Pasko at pang-Bagong Taon.
+- buko 480 | 4 na tasang hinimay na buko
+- kaong 170 | 1 maliit na garapon ng kaong, pinatulo
+- nata_de_coco 340 | 1 garapon ng nata de coco, pinatulo
+- fruit_cocktail 850 | 2 lata ng fruit cocktail, pinatulo
+- pinya_lata 225 | 1 maliit na lata ng pinya, pinatulo
+- gatas_kondensada 395 | 1 lata ng gatas na kondensada
+- cream 200 | 1 maliit na pakete ng table cream
+> Paghaluin nang marahan ang buko, kaong, nata de coco, pinya at fruit cocktail.
+> Ihalo ang gatas na kondensada at cream hanggang pantay.
+> Palamigin sa ref nang hindi bababa sa 4 na oras, o sa freezer nang 1 oras.
+> Ilipat sa mangkok at ihain.
+
+@ fruit-salad | Fruit Salad | Filipino Fruit Salad with Cheese | Panghimagas | 8 | https://panlasangpinoy.com/pinoy-fruit-salad-recipe/
+d: Fruit cocktail, kaong, nata de coco, buko at keso sa malamig na cream at gatas na kondensada.
+- cream 250 | 1 pakete (250 ml) ng all-purpose cream
+- gatas_kondensada 395 | 1 lata ng gatas na kondensada
+- fruit_cocktail 850 | 1 malaking lata ng fruit cocktail
+- kaong 340 | 1 garapon ng kaong
+- nata_de_coco 340 | 1 garapon ng nata de coco
+- buko 450 | 1/2 kilong hinimay na buko
+- keso 115 | 1/8 kilong keso, hiniwa nang maliliit
+> Patuluin ang fruit cocktail, nata de coco at kaong.
+> Pagsamahin ang lahat sa mangkok.
+> Haluin nang marahan hanggang pantay.
+> Takpan at palamigin nang 3 oras.
+> Ihain nang malamig.
+
+@ taho | Taho | Silken Tofu with Syrup and Tapioca Pearls | Merienda | 3 | https://panlasangpinoy.com/filipino-street-food-homemade-taho-recipe/
+d: Mainit na malambot na tokwa na may sago at arnibal. Karaniwang binibili sa naglalako tuwing umaga.
+- taho 620 | 620 gramong malambot na silken tofu
+- sago 120 | 3/4 tasang sago
+- tubig 1250 | 4 1/2 tasang tubig (sa sago) at 3/4 tasa (sa arnibal)
+- asukal_pula 150 | 3/4 tasang asukal na pula
+- vanilla 5 | 1 kutsaritang vanilla
+> Pakuluan ang sago hanggang lumambot at maging makunat, saka patuluin.
+> Ibabad ang sago sa maligamgam na tubig habang hindi pa inihahain.
+> Initin ang tubig, tunawin ang asukal na pula, ihalo ang vanilla at palamigin.
+> Initin ang tokwa sa microwave nang mga 2 1/2 minuto.
+> Ilagay ang tokwa sa baso at lagyan ng sago.
+> Buhusan ng arnibal at ihain habang mainit.
+
+@ nilupak | Nilupak | Mashed Cassava with Coconut | Kakanin | 6 | https://panlasangpinoy.com/nilupak-recipe/
+d: Dinikdik na kamoteng kahoy na hinaluan ng niyog, gatas na kondensada at mantikilya.
+- kamoteng_kahoy 450 | 1/2 kilong kinudkod na kamoteng kahoy
+- niyog 80 | 1 tasang kinudkod na niyog
+- gatas_kondensada 395 | 1 lata ng gatas na kondensada
+- mantikilya 42 | 3 kutsarang malambot na mantikilya
+- asin 1.5 | 1/4 kutsaritang asin
+- dahon_saging 0 | dahon ng saging, pang-sapin
+> Paghaluin ang kamoteng kahoy, niyog, gatas na kondensada, asin at mantikilya.
+> Lutuin sa mahina hanggang katamtamang apoy nang 20 hanggang 25 minuto habang hinahalo nang madalas.
+> Hulmahin sa maliit na mangkok.
+> Ilagay sa dahon ng saging at budburan ng kinudkod na niyog.
+> Lagyan ng mantikilya sa ibabaw at ihain.
+
+@ suman-cassava | Suman na Kamoteng Kahoy | Cassava Suman Wrapped in Banana Leaf | Kakanin | 10 | https://panlasangpinoy.com/cassava-suman-recipe/
+d: Kamoteng kahoy na hinaluan ng asukal at gata, binalot sa dahon ng saging at pinasingawan.
+- kamoteng_kahoy 900 | 1 kilong kinudkod na kamoteng kahoy
+- asukal_pula 300 | 1 1/2 tasang asukal na pula
+- kakang_gata 120 | 1/2 tasang kakang gata o gata
+- dahon_saging 0 | mga dahon ng saging, hiniwa nang 12 x 6 pulgada
+> Paghaluin ang kamoteng kahoy at asukal hanggang pantay.
+> Ihalo ang kakang gata.
+> Maglagay ng mga 1/2 tasa sa dahon at hubugin na parang rolyong 4 hanggang 5 pulgada.
+> Irolyo nang mahigpit sa dahon at itupi ang dulo.
+> Pasingawan nang 30 hanggang 35 minuto hanggang tumigas.
+> Palamigin bago ihain.

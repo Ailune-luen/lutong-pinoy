@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lutong Pinoy</title>
+<meta name="description" content="Mga lutong Pilipino na may sangkap, hakbang at tantiyang nutrisyon. May libreng JSON API.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./">Lutong <span>Pinoy</span></a>
+  <nav><a href="./">Mga Luto</a><a href="api.html">API</a></nav>
+</div></header>
+
+<main class="wrap">
+  <h1>Mga Lutong Pilipino</h1>
+  <p class="lead">{{COUNT}} na luto na may sangkap, madaling hakbang, at tantiyang nutrisyon bawat hain.</p>
+
+  <div class="tools">
+    <input id="q" type="search" placeholder="Hanapin: adobo, monggo, tinola..." aria-label="Hanapin ang luto">
+    <select id="cat" aria-label="Kategorya"><option value="">Lahat ng kategorya</option></select>
+    <select id="tag" aria-label="Para sa kalusugan"><option value="">Lahat ng health need</option></select>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <ul class="grid" id="list"></ul>
+
+  <noscript><ul><!--NOSCRIPT_LIST--></ul></noscript>
+
+  <footer>
+    Ang mga resipe ay batay sa mga lutong itinuturo sa <a href="https://panlasangpinoy.com/">Panlasang Pinoy</a>.
+    Bawat luto ay may link sa pinagkunan. Ang nutrisyon ay tantiya lang at hindi sinuri sa laboratoryo.
+  </footer>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let all = [], tags = {};
+
+function show() {
+  const q = $('q').value.trim().toLowerCase(), cat = $('cat').value, tag = $('tag').value;
+  const hits = all.filter(d =>
+    (!q || (d.name + ' ' + d.english + ' ' + d.description).toLowerCase().includes(q)) &&
+    (!cat || d.category === cat) && (!tag || d.health_tags.includes(tag)));
+  $('count').textContent = hits.length + ' na luto';
+  $('list').innerHTML = hits.map(d => `<li><a class="card" href="dish.html?d=${encodeURIComponent(d.slug)}">
+    <h3>${esc(d.name)}</h3><p class="en">${esc(d.english)}</p>
+    <div class="facts">${d.nutrition.kcal} kcal · ${d.nutrition.protein} g protina · ${d.nutrition.sodium} mg sodium</div>
+    <span class="pill cat">${esc(d.category)}</span>${d.health_tags.map(t => `<span class="pill">${esc(tags[t])}</span>`).join('')}
+  </a></li>`).join('');
+}
+
+fetch('api/dishes.json').then(r => r.json()).then(data => {
+  all = data.dishes; tags = data.health_tags;
+  $('cat').innerHTML += data.categories.map(c => `<option>${esc(c)}</option>`).join('');
+  $('tag').innerHTML += Object.entries(tags).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('');
+  const p = new URLSearchParams(location.search);
+  $('q').value = p.get('q') || '';
+  show();
+});
+['q', 'cat', 'tag'].forEach(id => $(id).addEventListener('input', show));
+</script>
+</body>
+</html>

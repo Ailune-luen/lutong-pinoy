@@ -1,0 +1,233 @@
+@ pata-tim | Pata Tim | Braised Pork Leg in Soy and Star Anise | Baboy | 6 | https://panlasangpinoy.com/pata-tim-recipe/
+d: Pata na pinalambot sa toyo, asukal na pula at star anise, may kabute at pechay.
+- baboy_pata 950 | 1 1/2 kilong pata
+- pampalasa_cube 10 | 1 pirasong pampalasang cube
+- pechay 300 | 1 tali ng maliit na pechay
+- kabute 150 | 10 pirasong shiitake na kabute
+- asukal_pula 75 | 6 na kutsarang asukal na pula
+- mantika 5 | 1 kutsaritang sesame oil
+- toyo 96 | 6 na kutsarang toyo
+- gawgaw 8 | 1 kutsarang gawgaw
+- pandan 0 | 3 star anise
+- paminta 6 | 2 kutsaritang buong paminta
+- tubig 1440 | 6 na tasang tubig
+> Lutuin ang pata sa oven o ihaw nang 20 minuto para pumula ang balat.
+> Pakuluan ang pata nang 15 minuto, saka patuluin at hugasan.
+> Pakuluan ang pata sa toyo, sesame oil, tubig at paminta hanggang lumambot.
+> Ilagay ang cube, star anise at kabute. Lutuin nang 20 minuto at magtira ng mga 2 1/2 tasang sarsa.
+> Ihalo ang asukal, saka ang gawgaw na tinunaw sa kaunting tubig. Lutuin hanggang lumapot.
+> Ilagay ang pechay nang 2 minuto at ihain kasama ng kanin.
+
+@ paksiw-na-pata | Paksiw na Pata | Pork Leg Braised in Vinegar | Baboy | 4 | https://panlasangpinoy.com/how-to-cook-paksiw-na-pata/
+d: Pata na niluto sa toyo, suka, asukal na pula at tuyong bulaklak ng saging.
+- baboy_pata 1100 | 2 kilong pata, hiniwa
+- pampalasa_cube 10 | 1 pirasong pampalasang cube
+- puso_saging 55 | 1 maliit na supot (55 gramo) ng tuyong bulaklak ng saging, ibinabad
+- toyo 120 | 1/2 tasang toyo
+- suka 75 | 5 kutsarang sukang niyog
+- laurel 1 | 5 dahon ng laurel
+- asukal_pula 60 | 5 kutsarang asukal na pula
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 15 | 3 butil ng bawang, dinikdik
+- tubig 960 | 4 na tasang tubig
+- paminta 6 | 2 kutsaritang buong paminta
+- mantika 14 | 1 kutsarang mantika
+- asin 1 | asin, ayon sa panlasa
+> Pakuluan ang pata sa 6 hanggang 8 tasang tubig nang 15 minuto. Itapon ang tubig.
+> Igisa ang bawang at sibuyas sa mantika hanggang lumambot.
+> Ilagay ang pata at haluin nang 2 minuto.
+> Ibuhos ang toyo at 4 na tasang tubig at pakuluan.
+> Ilagay ang paminta, laurel at cube. Takpan at hinaan ang apoy nang 45 minuto. Baligtarin ang karne, ibuhos ang suka at lutuin nang 10 minuto.
+> Ilagay ang bulaklak ng saging at lutuin nang 20 minuto.
+> Ihalo ang asukal at asin. Ihain kasama ng kanin.
+
+@ estofadong-pata | Estofadong Pata | Pork Leg Estofado with Banana | Baboy | 4 | https://panlasangpinoy.com/pata-estofado/
+d: Pata na niluto sa karamelong asukal, toyo at suka, may piniritong saging at karot.
+- baboy_pata 550 | 1 kilong pata, pinakuluan nang 15 minuto
+- pampalasa_cube 10 | 1 pirasong pampalasang cube
+- saging_saba 160 | 2 saging na saba, hiniwa
+- karot 120 | 1 karot, hiniwa
+- asukal_pula 100 | 8 kutsarang asukal na pula
+- toyo 80 | 5 kutsarang toyo
+- suka 75 | 5 kutsarang suka
+- bawang 15 | 3 butil ng bawang, tinadtad
+- laurel 0.6 | 3 dahon ng laurel
+- paminta 3 | 1 kutsaritang buong paminta
+- tubig 960 | 4 na tasang tubig
+- mantika 40 | 4 na kutsarang mantika (bahagi lang ang naiiwan)
+> Iprito ang saging hanggang pumula. Itabi.
+> Iprito ang pata sa natirang mantika.
+> Ilagay ang bawang, saka ang asukal na pula. Lutuin hanggang matunaw at maging karamelo.
+> Ibuhos ang toyo, suka, tubig at cube. Ilagay ang paminta at laurel. Takpan at hinaan ang apoy nang mga 40 minuto.
+> Baligtarin ang pata at lutuin nang 30 hanggang 40 minuto pa hanggang lumambot.
+> Ilagay ang karot at saging. Takpan at lutuin nang 5 minuto. Ihain kasama ng kanin.
+
+@ binagoongang-baboy | Binagoongang Baboy | Pork in Shrimp Paste | Baboy | 4 | https://panlasangpinoy.com/pork-binagoongan-recipe/
+d: Liempo na niluto sa bagoong alamang at kamatis, may talong. Masarap sa maraming kanin.
+- baboy_liempo 680 | 3/4 kilong liempo, hiniwa nang pa-kuwadrado
+- kamatis 200 | 2 kamatis, hiniwa
+- talong 150 | 1 talong, hiniwa
+- tubig 840 | 3 1/2 tasang sabaw ng baboy
+- suka 45 | 3 kutsarang suka
+- bagoong_alamang 60 | 4 na kutsarang bagoong alamang
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 15 | 3 butil ng bawang, tinadtad
+- asukal 8 | 2 kutsaritang asukal
+- paminta 0.3 | kaunting paminta
+- mantika 40 | 3 kutsarang mantika
+> Igisa ang bawang, sibuyas at kamatis sa mainit na mantika hanggang lumambot.
+> Ilagay ang liempo at lutuin hanggang pumula nang bahagya.
+> Ihalo ang bagoong at lutuin nang 5 minuto. Ibuhos ang suka at hayaang kumulo nang 2 minuto.
+> Ibuhos ang sabaw at pakuluan. Hinaan ang apoy nang mga 40 minuto hanggang lumambot. Dagdagan ng sabaw kung kailangan.
+> Ilagay ang talong, takpan at lutuin nang 3 minuto.
+> Timplahan ng asukal at paminta at ihain.
+
+@ binagoongang-talong | Binagoongang Talong | Eggplant in Shrimp Paste | Gulay | 4 | https://panlasangpinoy.com/binagoongang-talong/
+d: Piniritong talong na niluto sa bagoong alamang, kamatis at sili.
+- talong 300 | 2 talong, hiniwa
+- siling_labuyo 8 | 4 na sili, tinadtad
+- bagoong_alamang 52 | 3 1/2 kutsarang bagoong alamang
+- bawang 15 | 3 butil ng bawang, tinadtad
+- sibuyas 110 | 1 sibuyas, tinadtad
+- kamatis 100 | 1 kamatis, hiniwa
+- asukal_pula 4 | 1 kutsaritang asukal na pula
+- suka 15 | 1 kutsarang suka
+- mantika 40 | 4 na kutsarang mantika (bahagi lang ang naiiwan)
+- baboy_kasim 85 | kaunting baboy (85 gramo), hindi kailangan
+- tubig 180 | 3/4 tasang tubig
+- paminta 0.3 | paminta, ayon sa panlasa
+> Iprito ang hiniwang talong sa mainit na mantika. Itabi.
+> Igisa ang bawang, saka ang sibuyas at kamatis hanggang lumambot.
+> Ilagay ang sili at baboy kung meron, at lutuin hanggang pumula ang baboy.
+> Ihalo ang bagoong at lutuin sandali.
+> Ibuhos ang tubig at suka. Pakuluan, saka hinaan ang apoy.
+> Ibalik ang talong at lutuin sandali. Timplahan ng asukal at paminta at ihain.
+
+@ bicol-express | Bicol Express | Pork in Spicy Coconut Milk | Baboy | 6 | https://panlasangpinoy.com/bicol-express/
+d: Liempo na niluto sa gata, bagoong at maraming sili. Maanghang na ulam mula sa Bikol.
+- baboy_liempo 900 | 1 kilong liempo, hiniwa nang pahaba
+- gata 480 | 2 tasang gata
+- kakang_gata 480 | 2 tasang kakang gata
+- bagoong_alamang 60 | 1/4 tasang bagoong alamang
+- bawang 25 | 5 butil ng bawang, dinikdik
+- siling_labuyo 10 | 5 siling labuyo, tinadtad
+- luya 30 | 2 hinlalaking luya, tinadtad
+- sibuyas 110 | 1 sibuyas, tinadtad
+- siling_haba 30 | 2 siling haba, hiniwa
+- tubig 240 | 1 tasang tubig (kung kailangan)
+> Paghaluin sa kaserola ang baboy, bawang, sibuyas, luya, sili, bagoong at gata. Takpan at pakuluan.
+> Hinaan ang apoy nang mga 50 minuto. Lagyan ng tubig kung natutuyo.
+> Ihalo ang kakang gata at dagdag na bagoong kung kailangan.
+> Hayaang kumulo sa mahinang apoy hanggang lumapot ang sarsa.
+> Ihain habang mainit kasama ng kanin.
+
+@ bicol-express-na-manok | Bicol Express na Manok | Chicken Bicol Express | Manok | 4 | https://panlasangpinoy.com/chicken-bicol-express/
+d: Pitso ng manok sa gata, bagoong at sili. Mas magaan kaysa sa baboy.
+- manok_pitso 450 | 1/2 kilong pitso ng manok na walang buto, hiniwa
+- pampalasa_cube 10 | 1 pirasong pampalasang cube
+- gata 480 | 2 tasang gata
+- siling_haba 30 | 2 siling haba, hiniwa
+- siling_labuyo 10 | 5 siling labuyo, tinadtad
+- luya 15 | 1 hinlalaking luya, tinadtad
+- bagoong_alamang 15 | 1 kutsarang bagoong alamang
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 20 | 4 butil ng bawang, dinikdik
+- mantika 40 | 3 kutsarang mantika
+> Initin ang mantika. Igisa ang bawang, sibuyas at luya.
+> Ilagay ang manok at siling labuyo. Lutuin hanggang pumula nang bahagya.
+> Ibuhos ang gata at pakuluan.
+> Ilagay ang cube at hayaang kumulo hanggang mangalahati ang sarsa.
+> Ilagay ang bagoong at siling haba. Takpan at lutuin nang 2 minuto.
+> Ilipat sa mangkok at ihain.
+
+@ bicol-express-na-bangus | Bicol Express na Bangus | Milkfish Bicol Express | Isda | 5 | https://panlasangpinoy.com/bangus-bicol-express-recipe/
+d: Piniritong tiyan ng bangus na niluto sa maanghang na gata.
+- bangus 1100 | 1 1/2 kilong tiyan ng bangus, hiniwa
+- gata 480 | 2 tasang gata
+- harina 40 | 3/4 tasang harina (pambalot; bahagi lang ang naiiwan)
+- siling_labuyo 6 | 3 siling labuyo
+- siling_haba 45 | 3 siling haba
+- sibuyas 110 | 1 sibuyas, tinadtad
+- luya 30 | 2 hinlalaking luya, tinadtad
+- bawang 25 | 5 butil ng bawang, tinadtad
+- bagoong_alamang 15 | 1 kutsarang bagoong alamang
+- mantika 60 | 1 tasang mantika para sa pagprito (mga 4 na kutsara ang naiiwan)
+- asin 9 | 1 1/2 kutsarang asin (pampahid; bahagi lang ang naiiwan)
+- paminta 0.5 | paminta, ayon sa panlasa
+> Pahiran ng asin ang isda at hayaan sandali.
+> Ibalot nang manipis sa harina at iprito hanggang pumula ang dalawang gilid.
+> Sa natirang mantika, igisa ang sibuyas, bawang at luya hanggang lumambot.
+> Ihalo ang bagoong, ibuhos ang gata, takpan at hayaang kumulo.
+> Ilagay ang sili at paminta.
+> Ibalik ang piniritong isda, hayaang kumulo sandali at ihain kasama ng kanin.
+
+@ lumpiang-shanghai | Lumpiang Shanghai | Fried Pork Spring Rolls | Baboy | 6 | https://panlasangpinoy.com/how-to-cook-lumpiang-shanghai-lumpia-knr-pc/
+d: Maliliit na piniritong lumpia na may giniling na baboy, karot at sibuyas. Paborito sa handaan.
+- baboy_giniling 1130 | 1 1/4 kilong giniling na baboy
+- pampalasa_cube 10 | 1 pirasong pampalasang cube
+- lumpia_wrapper 500 | 50 pirasong balat ng lumpia
+- karot 95 | 3/4 tasang tinadtad na karot
+- sibuyas 220 | 2 sibuyas, tinadtad
+- itlog 100 | 2 itlog
+- perehil 15 | 1/4 tasang tinadtad na perehil
+- paminta 1 | 1/2 kutsaritang paminta
+- asin 5 | 1 kutsaritang asin
+- mantika 100 | 2 tasang mantika para sa pagprito (mga 7 kutsara ang naiiwan)
+- bawang 3 | 1 kutsaritang garlic powder
+> Paghaluin ang baboy, karot, sibuyas at perehil.
+> Ilagay ang itlog, paminta, asin, sesame oil at garlic powder. Haluing mabuti.
+> Durugin at ihalo ang cube.
+> Lagyan ng 1 hanggang 1 1/2 kutsarang palaman ang bawat balat at irolyo nang mahigpit.
+> Iprito sa mahina hanggang katamtamang init na mantika hanggang pumula. Patuluin sa papel.
+
+@ lumpiang-manok | Lumpiang Manok | Chicken Spring Rolls | Manok | 6 | https://panlasangpinoy.com/chicken-lumpia/
+d: Piniritong lumpia na may giniling na manok at karot. Mas magaan kaysa sa baboy.
+- lumpia_wrapper 300 | 30 pirasong balat ng lumpia
+- mantika 70 | 2 tasang mantika para sa pagprito (mga 5 kutsara ang naiiwan)
+- manok_giniling 570 | 1/2 kilong giniling na manok at kaunti pa
+- toyo 10 | 2 kutsaritang toyo
+- sibuyas 110 | 1 sibuyas, tinadtad
+- karot 95 | 3/4 tasang tinadtad na karot
+- itlog 50 | 1 itlog
+- paminta 1 | 1/2 kutsaritang paminta
+> Paghaluing mabuti ang lahat ng sangkap ng palaman.
+> Maglagay ng 1 1/2 kutsarang palaman sa balat, irolyo nang mahigpit at idikit gamit ang tubig.
+> Initin ang mantika sa katamtamang apoy.
+> Iprito nang paunti-unti nang mga 8 minuto.
+> Patuluin nang 5 minuto at ihain habang mainit.
+
+@ embutido | Embutido | Steamed Pork Meatloaf | Baboy | 8 | https://panlasangpinoy.com/pork-embutido-steamed-filipino-meatloaf/
+d: Giniling na baboy na may keso, pasas at gulay, binalot sa foil at pinasingawan. Pang-Pasko at pang-pista.
+- baboy_giniling 1360 | 1 1/2 kilong giniling na baboy
+- sibuyas 150 | 1 malaking sibuyas, tinadtad
+- bell_pepper 150 | 1 malaking pulang bell pepper, tinadtad
+- karot 150 | 1 malaking karot, tinadtad
+- pickle_relish 200 | 3/4 hanggang 1 tasang sweet pickle relish
+- pasas 85 | 1 maliit na pakete ng pasas
+- keso 170 | 1 1/2 tasang ginadgad na keso
+- itlog 150 | 3 itlog
+- paminta 0.5 | 1/4 kutsaritang paminta
+- asin 5 | 1 kutsaritang asin
+- breadcrumbs 220 | 2 tasang breadcrumbs
+> Paghaluin ang baboy, gulay, relish, pasas, keso, itlog, asin at paminta.
+> Ihalo ang breadcrumbs hanggang pantay.
+> Maglagay ng 1 tasa ng halo sa foil, hubugin na parang rolyo, at isara nang mahigpit.
+> Pasingawan sa kumukulong tubig sa katamtamang apoy nang mga 60 minuto.
+> Palamigin at ilagay sa ref nang 2 oras.
+> Hiwain at ihain, o iprito muna ang mga hiwa.
+
+@ bagoong-rice | Bagoong Rice | Shrimp Paste Fried Rice | Kanin | 5 | https://panlasangpinoy.com/bagoong-rice-recipe/
+d: Sinangag na hinaluan ng bagoong, nilagyan ng liempo, hilaw na mangga at dahon ng sibuyas.
+- baboy_liempo 115 | 1/8 kilong liempo, hiniwa nang manipis
+- sibuyas_dahon 15 | 3 kutsarang tinadtad na dahon ng sibuyas
+- mangga_hilaw 80 | 1/2 tasang tinadtad na hilaw na mangga
+- kanin 800 | 5 tasang kanin
+- bagoong_alamang 45 | 3 kutsarang ginisang bagoong
+- bawang 5 | 1 kutsaritang tinadtad na bawang
+- mantika 14 | 1 kutsarang mantika
+> Lutuin ang liempo sa mainit na kawali hanggang lumabas ang mantika nito.
+> Ihalo ang 1 kutsarang bagoong, lutuin sandali at itabi ang baboy.
+> Initin ang mantika sa parehong kawali at iprito ang bawang.
+> Ilagay ang natitirang 2 kutsarang bagoong at lutuin sa katamtamang apoy.
+> Ilagay ang kanin, haluing mabuti at lutuin nang mga 10 minuto habang kinakayod ang kawali.
+> Lagyan sa ibabaw ng baboy, mangga at dahon ng sibuyas.

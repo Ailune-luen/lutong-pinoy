@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lutong Pinoy API</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./">Lutong <span>Pinoy</span></a>
+  <nav><a href="./">Mga Luto</a><a href="api.html">API</a></nav>
+</div></header>
+
+<main class="wrap">
+  <h1>Libreng API</h1>
+  <p class="lead">Mga JSON file lang ito. Walang key, walang bayad. Puwedeng gamitin ng kahit anong app.</p>
+
+  <h2>1. Lahat ng luto</h2>
+  <pre>GET api/dishes.json</pre>
+  <p>Listahan ng lahat ng luto na may nutrisyon bawat hain. Gamitin ito sa paghahanap.</p>
+  <pre>{
+  "count": 307,
+  "health_tags": { "sodium": "Low Sodium", ... },
+  "categories": [ "Baboy", "Gulay", ... ],
+  "dishes": [
+    { "slug": "ginisang-monggo", "name": "Ginisang Monggo", "english": "Sauteed Mung Beans",
+      "category": "Gulay", "servings": 6, "description": "...",
+      "nutrition": { "kcal": 250, "protein": 14.2, "carbs": 30.1, "fat": 8.3,
+                     "fiber": 9.1, "sugar": 3.2, "sodium": 520 },
+      "health_tags": [ "fiber" ], "allergens": [ "fish" ], "meats": [ "pork" ],
+      "source": "https://panlasangpinoy.com/..." }
+  ]
+}</pre>
+
+  <h2>2. Isang luto</h2>
+  <pre>GET api/dishes/{slug}.json</pre>
+  <p>Kumpleto: lahat ng nasa itaas, kasama ang <code>ingredients</code> (text, grams, item) at <code>steps</code>.</p>
+
+  <h2>Mga patakaran ng health tags (bawat hain)</h2>
+  <table>
+    <tr><th>Tag</th><th>Patakaran</th></tr>
+    <tr><td>sodium</td><td>400 mg o mas mababa</td></tr>
+    <tr><td>sugar</td><td>5 g o mas mababa</td></tr>
+    <tr><td>protein</td><td>20 g o mas mataas</td></tr>
+    <tr><td>fiber</td><td>5 g o mas mataas</td></tr>
+    <tr><td>fat</td><td>10 g o mas mababa</td></tr>
+    <tr><td>calorie</td><td>300 kcal o mas mababa</td></tr>
+  </table>
+
+  <h2>Halimbawa (JavaScript)</h2>
+  <pre>const res = await fetch('https://USERNAME.github.io/lutong-pinoy/api/dishes.json');
+const data = await res.json();
+const monggo = data.dishes.filter(d => d.name.toLowerCase().includes('monggo'));</pre>
+
+  <h2>Paalala</h2>
+  <p class="note">Ang nutrisyon ay tantiya mula sa timbang ng bawat sangkap (USDA FoodData Central at Philippine
+  Food Composition Tables). Hindi ito sinuri sa laboratoryo. Ang mga resipe ay batay sa mga lutong itinuturo sa
+  Panlasang Pinoy, isinulat muli sa simpleng Tagalog, at may link sa pinagkunan.</p>
+</main>
+</body>
+</html>

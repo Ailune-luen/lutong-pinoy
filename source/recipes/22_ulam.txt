@@ -1,0 +1,276 @@
+@ kinamatisang-manok | Kinamatisang Manok | Chicken Stewed with Tomatoes | Manok | 5 | https://panlasangpinoy.com/kinamatisang-manok/
+d: Manok sa sabaw na maraming kamatis at luya, may pechay at siling haba. Magaan at maasim-asim.
+- manok 325 | 1/2 kilong manok, hiniwa
+- kamatis 400 | 4 na kamatis, hiniwa sa apat
+- pampalasa_cube 10 | 1 pirasong chicken cube
+- pechay 400 | 2 tali ng maliit na pechay
+- siling_haba 45 | 3 siling haba
+- sibuyas 110 | 1 sibuyas, hiniwa
+- luya 45 | 3 hinlalaking luya, dinikdik
+- bawang 15 | 3 butil ng bawang, tinadtad
+- tubig 480 | 2 tasang tubig
+- mantika 40 | 3 kutsarang mantika
+- patis 15 | 2 kutsaritang patis at dagdag ayon sa panlasa
+- paminta 0.5 | paminta, ayon sa panlasa
+> Iprito ang bawang sa mainit na mantika hanggang pumula nang bahagya.
+> Ilagay ang sibuyas at luya at hintaying lumambot.
+> Iprito ang manok nang mga 1 minuto bawat gilid.
+> Ilagay ang kalahati ng kamatis at lutuin nang 2 minuto. Ibuhos ang tubig at pakuluan.
+> Ilagay ang cube at patis. Takpan at hinaan ang apoy nang 20 minuto.
+> Ilagay ang natitirang kamatis, siling haba at pechay. Takpan at lutuin nang 3 minuto.
+> Timplahan ng paminta at patis at ihain kasama ng kanin.
+
+@ sarciadong-manok | Sarciadong Manok | Chicken in Tomato Sauce with Green Peas | Manok | 4 | https://panlasangpinoy.com/sarciadong-manok/
+d: Manok na pinalambot sa ginisang kamatis at sabaw, may gisantes at laurel.
+- manok 650 | 1 kilong manok, hiniwa
+- kamatis 400 | 4 na hinog na kamatis, hiniwa
+- tomato_paste 55 | 55 gramong tomato paste (hindi kailangan)
+- gisantes 110 | 3/4 tasang gisantes
+- perehil 4 | 1 kutsarang tinadtad na perehil
+- laurel 1 | 5 dahon ng laurel
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 20 | 4 butil ng bawang, tinadtad
+- tubig 480 | 2 tasang sabaw ng manok
+- mantika 40 | 3 kutsarang mantika
+- patis 15 | patis at paminta, ayon sa panlasa
+> Igisa ang bawang, sibuyas at kamatis sa mainit na mantika.
+> Ilagay ang manok at lutuin hanggang pumula nang bahagya.
+> Ihalo ang tomato paste at sabaw at pakuluan.
+> Ilagay ang laurel at perehil. Takpan at hayaang kumulo sa mahina hanggang katamtamang apoy nang 35 hanggang 40 minuto. Lagyan ng sabaw kung kailangan.
+> Ihalo ang gisantes at timplahan ng patis at paminta.
+> Ihain habang mainit.
+
+@ pinatisang-manok | Pinatisang Manok | Chicken Braised in Fish Sauce and Ginger | Manok | 3 | https://panlasangpinoy.com/pinatisang-manok-recipe/
+d: Simpleng manok na niluto sa patis, luya at sabaw, may spinach o dahon ng sili.
+- manok 325 | 1/2 kilong manok, hiniwa
+- spinach 75 | 1/2 tali ng spinach o dahon ng sili
+- patis 45 | 3 kutsarang patis
+- luya 10 | 1 maliit na luya, hiniwa nang pahaba
+- tubig 480 | 2 tasang sabaw ng manok
+- mantika_baboy 27 | 2 kutsarang taba ng bacon o mantika
+> Initin ang kaserola at ilagay ang taba.
+> Igisa ang luya nang 1 hanggang 2 minuto.
+> Ilagay ang manok at lutuin hanggang pumula ang labas.
+> Ibuhos ang patis at lutuin sa mahinang apoy nang 5 minuto.
+> Ibuhos ang sabaw, pakuluan, at hayaang kumulo nang mga 30 minuto hanggang lumambot.
+> Ihalo sandali ang spinach, patayin ang apoy at takpan nang 2 minuto. Ihain.
+
+@ guisantes-na-manok | Guisantes na Manok | Chicken with Green Peas and Tomatoes | Manok | 6 | https://panlasangpinoy.com/chicken-guisantes-recipe/
+d: Hita ng manok na niluto sa kamatis at sabaw, may maraming gisantes at inihaw na bell pepper.
+- manok_hita 650 | 1 kilong hita ng manok, hiniwa
+- gisantes 215 | 1 1/2 tasang gisantes
+- kamatis 400 | 1 lata (400 gramo) ng hiniwang kamatis
+- tubig 360 | 1 1/2 tasang sabaw ng manok
+- bell_pepper 150 | 1 inihaw na pulang bell pepper, hiniwa
+- sibuyas 110 | 1 sibuyas, hiniwa nang maliliit
+- bawang 20 | 4 butil ng bawang, dinikdik
+- mantika 40 | 3 kutsarang mantika
+- asin 2 | asin at paminta, ayon sa panlasa
+> Initin ang mantika sa kaserola.
+> Igisa ang bawang at sibuyas hanggang lumambot.
+> Iprito ang manok nang mga 2 minuto bawat gilid.
+> Ilagay ang kamatis at sabaw. Pakuluan, takpan at hayaang kumulo nang 30 hanggang 40 minuto.
+> Ihalo ang gisantes nang 3 minuto, saka ang bell pepper nang 3 minuto pa.
+> Timplahan ng asin at paminta at ihain kasama ng kanin.
+
+@ tinolang-manok-sa-gata | Tinolang Manok sa Gata | Chicken Tinola in Coconut Milk | Manok | 5 | https://panlasangpinoy.com/tinolang-manok-sa-gata-recipe/
+d: Tinolang manok na may gata. Malapot at malinamnam, may papaya at malunggay.
+- manok 650 | 1 kilong manok, hiniwa
+- malunggay 30 | 1 tasang malunggay
+- gata 480 | 2 tasang gata
+- papaya_hilaw 400 | 1 maliit na hilaw na papaya, hiniwa
+- sibuyas 110 | 1 sibuyas, hiniwa
+- luya 45 | 3 hinlalaking luya, hiniwa nang pahaba
+- bawang 20 | 4 butil ng bawang, dinikdik
+- siling_labuyo 6 | 3 siling labuyo
+- pampalasa_cube 10 | 1 pirasong chicken cube
+- tubig 480 | 2 tasang tubig
+- paminta 1 | 1/2 kutsaritang paminta
+- patis 30 | 2 kutsarang patis
+- mantika 40 | 3 kutsarang mantika
+> Igisa ang bawang, sibuyas at luya sa mainit na mantika hanggang lumambot.
+> Ilagay ang manok at lutuin hanggang pumula.
+> Ibuhos ang gata at pakuluan.
+> Ilagay ang paminta at sili. Takpan at hinaan ang apoy nang mga 35 minuto.
+> Ilagay ang papaya, takpan at lutuin nang 7 minuto.
+> Ibuhos ang tubig at ilagay ang cube. Hayaang kumulo nang 5 hanggang 8 minuto, saka ilagay ang malunggay at patis nang 3 minuto.
+
+@ ginataang-manok-may-papaya | Ginataang Manok na may Papaya | Chicken and Green Papaya in Coconut Milk | Manok | 4 | https://panlasangpinoy.com/ginataang-manok-with-papaya/
+d: Manok at hilaw na papaya sa gata na may sili at spinach.
+- manok 325 | 1/2 kilong manok, hiniwa
+- papaya_hilaw 400 | 1 maliit na hilaw na papaya, hiniwa
+- spinach 30 | 1 tasang spinach
+- gata 480 | 2 tasang gata
+- siling_labuyo 12 | 6 na sili
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 20 | 4 butil ng bawang, tinadtad
+- luya 30 | 2 hinlalaking luya, hiniwa nang pahaba
+- mantika 54 | 4 na kutsarang mantika
+- patis 15 | patis at paminta, ayon sa panlasa
+> Initin ang mantika sa kaserola.
+> Iprito ang manok nang mga 1 1/2 minuto bawat gilid at itabi.
+> Igisa ang sibuyas, bawang at luya sa natirang mantika hanggang lumambot.
+> Ibalik ang manok, lutuin nang 1 minuto, ibuhos ang gata at pakuluan.
+> Ilagay ang sili. Takpan at hayaang kumulo sa mahina hanggang katamtamang apoy nang mga 30 minuto.
+> Ilagay ang papaya nang 5 minuto, saka ang spinach nang 2 minuto.
+> Timplahan ng patis at paminta at ihain.
+
+@ lechon-manok | Lechon Manok | Filipino Roast Chicken | Manok | 4 | https://panlasangpinoy.com/lechon-manok-recipe/
+d: Buong manok na ibinabad sa tanglad, luya, bawang at soda, pinalamanan ng tanglad at dahon ng sibuyas, at iniikot sa ihawan.
+- manok 900 | 1 buong manok (1 hanggang 1 1/2 kilo)
+- luya 60 | 4 na hinlalaking luya, dinikdik
+- bawang 25 | 5 butil ng bawang, dinikdik
+- sibuyas 110 | 1 pulang sibuyas, hiniwa
+- laurel 1 | 5 dahon ng laurel, dinurog
+- tanglad 40 | 2 tangkay ng tanglad, pinitpit
+- asin 5 | 1 kutsaritang magaspang na asin
+- paminta 0.5 | 1/4 kutsaritang paminta
+- asukal 40 | 1 3/4 tasang 7-Up (pambabad)
+- sibuyas_dahon 100 | 2 tali ng dahon ng sibuyas (palaman)
+> Paghaluin sa malaking mangkok ang lahat ng sangkap ng pambabad.
+> Ilagay ang manok sa plastik na lalagyan kasama ng pambabad, at ilagay ang sibuyas at tanglad sa loob ng manok. Ilagay sa ref magdamag.
+> Alisin ang manok at palamanan ng sariwang tanglad at dahon ng sibuyas.
+> Tuhugin sa pang-ikot na ihawan at siguraduhing nakakabit ang dalawang dulo.
+> Ihawin habang umiikot nang 2 1/2 hanggang 3 oras hanggang maluto.
+> Ihain kasama ng sarsang lechon manok at atsara.
+
+@ curry-na-manok | Curry na Manok | Filipino Chicken Curry | Manok | 4 | https://panlasangpinoy.com/filipino-style-chicken-curry-knr-mm/
+d: Manok sa gata at curry na may patatas, bell pepper at kintsay. Bersyong Pilipino na hindi masyadong maanghang.
+- manok 800 | 1 1/4 kilong manok, hiniwa
+- gata 240 | 1 tasang gata (o 1 pakete ng ginataang gulay mix)
+- patatas 450 | 2 patatas, hiniwa
+- bell_pepper 240 | 2 pulang bell pepper, hiniwa nang pa-kuwadrado
+- kintsay 75 | 3/4 tasang tinadtad na kintsay
+- sibuyas 220 | 2 pulang sibuyas, tinadtad
+- bawang 15 | 3 butil ng bawang, tinadtad
+- curry_powder 10 | 1 1/2 kutsarang curry powder
+- siling_haba 45 | 3 siling haba
+- mantika 40 | 4 na kutsarang mantika (bahagi lang ang naiiwan)
+- tubig 480 | 2 tasang tubig
+- patis 7 | 1 1/2 kutsaritang patis
+- paminta 0.5 | 1/4 kutsaritang paminta
+> Iprito ang manok sa mainit na mantika hanggang pumula at itabi.
+> Igisa ang sibuyas, bawang at kintsay sa parehong mantika hanggang lumambot.
+> Ihalo ang gata sa tubig, ibuhos sa kaserola at pakuluan.
+> Ihalo ang curry powder hanggang matunaw.
+> Ibalik ang manok. Takpan at hayaang kumulo nang 30 hanggang 35 minuto.
+> Ilagay ang patatas, bell pepper at siling haba. Lutuin nang 5 hanggang 8 minuto.
+> Timplahan ng patis at paminta at ihain kasama ng kanin.
+
+@ sinaing-na-tulingan | Sinaing na Tulingan | Slow-Cooked Bullet Tuna with Bilimbi | Isda | 4 | https://panlasangpinoy.com/sinaing-na-tulingan-recipe/
+d: Tulingan na pinakuluan nang matagal kasama ng kamias at asin, kilala sa Batangas. Tumatagal nang ilang araw.
+- tuna 600 | 4 na tulingan, nilinis
+- kamias 120 | 8 hanggang 10 kamias
+- tubig 1200 | 4 hanggang 6 na tasang tubig
+- asin 18 | 4 hanggang 5 kutsarang magaspang na asin (bahagi lang ang naiiwan sa isda)
+- dahon_saging 0 | dahon ng saging (hindi kailangan)
+> Alisin ang lamang-loob at hasang ng isda, putulin ang buntot at hugasang mabuti.
+> Hiwaan nang pahilis ang isang gilid at minsan nang pahaba ang kabila. Ibabad sa tubig nang 10 minuto.
+> Pahiran ng asin ang loob at labas. Hayaan nang 10 hanggang 15 minuto.
+> Ikalat ang kamias sa kaserola at ilagay ang isda sa ibabaw (nakabalot sa dahon ng saging kung meron).
+> Lagyan ng tubig hanggang mapantayan ang isda. Pakuluan, saka hinaan ang apoy nang 4 hanggang 5 oras. Dagdagan ng tubig kung kailangan.
+> Ihain ang isda kasama ng sabaw at mainit na kanin.
+
+@ tinolang-bangus | Tinolang Bangus | Milkfish in Ginger Broth | Isda | 4 | https://panlasangpinoy.com/tinolang-bangus-recipe/
+d: Bangus sa sabaw na may luya, sayote, malunggay at dahon ng sili.
+- bangus 550 | 1 malaking bangus, hiniwa
+- malunggay 45 | 1 1/2 tasang dahon ng malunggay
+- dahon_sili 45 | 1 1/2 tasang dahon ng sili
+- sayote 400 | 2 sayote, hiniwa sa apat
+- luya 15 | 1 hinlalaking luya, hiniwa nang pahaba
+- sibuyas 110 | 1 sibuyas, hiniwa
+- patis 45 | 3 kutsarang patis
+- tubig 1900 | 8 tasang tubig
+- paminta 0.5 | 1/4 kutsaritang paminta
+- mantika 27 | 2 kutsarang mantika
+> Initin ang mantika at igisa ang sibuyas at luya.
+> Ilagay ang paminta at tubig at pakuluan.
+> Ilagay ang isda, pakuluan muli, takpan at hinaan ang apoy nang 20 minuto.
+> Ihalo ang patis at sayote. Lutuin nang 8 minuto.
+> Ilagay ang malunggay at dahon ng sili. Lutuin nang 2 minuto.
+> Ihain habang mainit kasama ng kanin.
+
+@ kinamatisang-isda | Kinamatisang Isda | Fish Simmered in Tomato Broth | Isda | 3 | https://panlasangpinoy.com/kinamatisang-isda-red-snapper-with-tomato/
+d: Isda sa sabaw ng dinurog na kamatis at sibuyas. Walang mantika at napakasimple.
+- isda 550 | 1 kilong maya-maya o iba pang isda, nilinis
+- kamatis 400 | 4 na kamatis, hiniwa
+- sibuyas 150 | 1 malaking sibuyas, hiniwa
+- tubig 1200 | 5 tasang tubig
+- patis 30 | 2 kutsarang patis
+> Pakuluan ang tubig sa kaserola.
+> Ilagay ang kamatis at sibuyas. Takpan at hayaang kumulo nang 12 hanggang 15 minuto. Lagyan ng tubig kung kailangan.
+> Durugin ang kamatis at sibuyas para lumabas ang lasa.
+> Ilagay ang isda, takpan at lutuin sa mahina hanggang katamtamang apoy nang 15 minuto.
+> Ihalo ang patis at lutuin nang 3 minuto hanggang lumapot ang sabaw ayon sa gusto.
+> Ihain habang mainit kasama ng kanin.
+
+@ tinolang-halaan | Tinolang Halaan | Clam Soup with Ginger | Pagkaing-dagat | 4 | https://panlasangpinoy.com/clam-soup-tinolang-halaan/
+d: Malinaw na sabaw ng halaan na may luya at spinach. Handa sa loob ng 15 minuto.
+- halaan 100 | 1/2 kilong halaan (may shell)
+- spinach 150 | 1 tali ng sariwang spinach
+- sibuyas 110 | 1 sibuyas, hiniwa
+- luya 15 | 1 hinlalaking luya, hiniwa nang pahaba
+- tubig 720 | 3 tasang tubig
+- asin 3 | asin at paminta, ayon sa panlasa
+> Pakuluan ang tubig.
+> Ilagay ang luya at sibuyas. Takpan at pakuluan sa katamtamang apoy nang 3 hanggang 5 minuto.
+> Ilagay ang halaan at hayaang kumulo nang 5 hanggang 10 minuto.
+> Ilagay ang spinach, takpan at lutuin nang mga 1 minuto.
+> Timplahan ng asin at paminta.
+> Ihain.
+
+@ tinolang-tahong | Tinolang Tahong | Mussel Soup with Ginger | Pagkaing-dagat | 4 | https://panlasangpinoy.com/tinolang-tahong/
+d: Tahong sa sabaw na may maraming luya at dahon ng sili. Mura at mayaman sa iron.
+- tahong 115 | 1/2 kilong tahong na may shell, nilinis
+- dahon_sili 60 | 2 tasang spinach o dahon ng sili
+- luya 45 | 3 hinlalaking luya, hiniwa nang pahaba
+- sibuyas 110 | 1 sibuyas, hiniwa
+- bawang 25 | 5 butil ng bawang, dinikdik
+- asin 8 | 1 1/2 kutsaritang asin o 3 kutsarang patis
+- paminta 1 | 1/2 kutsaritang paminta
+- tubig 720 | 3 tasang tubig
+- mantika 27 | 2 kutsarang mantika
+- siling_haba 30 | 2 siling haba (hindi kailangan)
+> Initin ang mantika sa kaserola.
+> Igisa ang bawang at sibuyas.
+> Ilagay ang luya at tahong at lutuin sandali.
+> Ibuhos ang tubig at pakuluan nang mga 5 minuto.
+> Ilagay ang dahon ng sili at lutuin nang mga 3 minuto.
+> Timplahan ng asin o patis at paminta at ihain.
+
+@ adobong-hipon-sa-gata | Adobong Hipon sa Gata | Shrimp Adobo in Coconut Milk | Pagkaing-dagat | 4 | https://panlasangpinoy.com/adobong-hipon-sa-gata/
+d: Hipon na niluto sa adobo na may gata. Malapot at malinamnam ang sarsa.
+- hipon 270 | 1/2 kilong hipon na may ulo at balat, nilinis
+- bawang 30 | 5 hanggang 6 na butil ng bawang, dinikdik
+- laurel 1 | 4 hanggang 5 dahon ng laurel
+- gata 240 | 1 tasang gata
+- paminta 3 | 1 kutsaritang buong paminta
+- toyo 48 | 3 kutsarang toyo
+- suka 30 | 2 kutsarang suka
+- tubig 120 | 1/2 tasang tubig
+- mantika 40 | 3 kutsarang mantika
+- asin 1 | asin, ayon sa panlasa
+> Initin ang mantika sa kawali.
+> Iprito ang bawang at paminta hanggang kumayumanggi.
+> Ilagay ang hipon at lutuin hanggang mamula.
+> Ibuhos ang toyo at tubig at pakuluan nang 2 minuto.
+> Ilagay ang laurel at suka. Takpan at pakuluan nang 2 hanggang 3 minuto.
+> Ibuhos ang gata, pakuluan nang 2 minuto at lagyan ng asin.
+> Ilipat ang hipon sa mangkok, hayaang lumapot ang sarsa at ibuhos sa ibabaw.
+
+@ adobong-tahong | Adobong Tahong | Mussel Adobo | Pagkaing-dagat | 4 | https://panlasangpinoy.com/adobong-tahong-recipe/
+d: Laman ng tahong na niluto sa toyo, suka, laurel at maraming bawang.
+- tahong 450 | 1/2 kilong laman ng tahong
+- bawang 35 | 3 butil ng bawang (dinikdik) at 2 kutsarang piniritong bawang
+- toyo 48 | 3 kutsarang toyo
+- suka 30 | 2 kutsarang suka
+- laurel 0.8 | 4 na dahon ng laurel
+- paminta 3 | 1/2 kutsarang buong paminta
+- mantika 27 | 2 kutsarang mantika
+- asin 1 | asin, ayon sa panlasa
+> Initin ang mantika at iprito ang bawang at paminta hanggang pumula.
+> Ilagay ang tahong at haluin nang 2 minuto.
+> Ilagay ang laurel, toyo at 1 kutsarang piniritong bawang. Pakuluan, saka hinaan ang apoy nang 5 hanggang 7 minuto.
+> Ibuhos ang suka, pakuluan muli at lutuin nang 3 minuto.
+> Timplahan ng asin.
+> Ilagay sa plato at budburan ng natitirang piniritong bawang.

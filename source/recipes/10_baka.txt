@@ -1,0 +1,225 @@
+@ kalderetang-baka | Kalderetang Baka | Beef Caldereta | Baka | 6 | https://panlasangpinoy.com/beef-kaldereta/
+d: Baka na pinalambot sa sarsang kamatis at liver spread, may patatas, karot, olibo at bell pepper.
+- baka_laman 900 | 1 kilong baka, hiniwa nang pa-kuwadrado
+- bawang 15 | 3 butil ng bawang, dinikdik at tinadtad
+- sibuyas 110 | 1 sibuyas, tinadtad
+- toyo 60 | 1/4 tasang toyo
+- tubig 480 | 2 tasang sabaw ng baka
+- tomato_sauce 240 | 1 tasang tomato sauce
+- liver_spread 120 | 1/2 tasang liver spread
+- bell_pepper 240 | 1 pula at 1 berdeng bell pepper, hiniwa
+- patatas 280 | 2 tasang patatas, hiniwa
+- karot 260 | 2 tasang karot, hiniwa
+- olibo 90 | 2/3 tasang berdeng olibo
+- laurel 0.6 | 3 dahon ng laurel
+- siling_labuyo 2 | 1 kutsaritang dinurog na sili
+- mantika 55 | 1/4 tasang mantika
+- asin 2 | asin at paminta, ayon sa panlasa
+> Ibabad ang baka sa toyo nang 30 minuto.
+> Igisa ang bawang at sibuyas sa mainit na mantika hanggang bumango.
+> Ilagay ang baka at lutuin hanggang pumula ang lahat ng gilid.
+> Ibuhos ang tomato sauce at sabaw. Ilagay ang laurel. Pakuluan, takpan at hinaan ang apoy hanggang lumambot ang baka.
+> Ilagay ang karot, patatas, olibo, liver spread at sili. Lutuin nang 8 hanggang 10 minuto.
+> Ilagay ang bell pepper nang mga 3 minuto. Timplahan at ihain kasama ng kanin.
+
+@ kalderetang-batangas | Kalderetang Batangas | Batangas-Style Beef Caldereta | Baka | 4 | https://panlasangpinoy.com/batangas-kaldereta/
+d: Kaldereta na walang tomato sauce. Malapot dahil sa liver spread, peanut butter, keso at breadcrumbs.
+- baka_laman 1360 | 1 1/2 kilong baka, hiniwa nang pa-kuwadrado
+- sibuyas 330 | 3 pulang sibuyas, tinadtad
+- bawang 40 | 8 butil ng bawang, tinadtad
+- liver_spread 85 | 1 maliit na lata ng liver spread
+- peanut_butter 32 | 2 kutsarang peanut butter (hindi kailangan)
+- keso 30 | 1/4 tasang ginadgad na keso
+- pickle_relish 45 | 3 kutsarang sweet pickle relish
+- atsuete 3 | 1 kutsaritang atsuete powder
+- pampalasa_cube 10 | 1 kutsarang beef powder o 1 pirasong cube
+- siling_labuyo 6 | 3 siling labuyo, tinadtad
+- toyo 105 | 1/4 tasang toyo at 3 kutsarang Worcestershire sauce
+- tubig 960 | 4 na tasang tubig
+- margarina 42 | 3 kutsarang margarina
+- breadcrumbs 15 | 2 kutsarang breadcrumbs
+- asin 2 | asin at paminta, ayon sa panlasa
+> Pahiran ng toyo ang baka at hayaan nang mga 30 minuto.
+> Tunawin ang margarina, ihalo ang atsuete, saka igisa ang bawang at sibuyas hanggang lumambot.
+> Ilagay ang baka at lutuin hanggang pumula. Ilagay ang Worcestershire at relish at lutuin nang 2 minuto.
+> Ibuhos ang tubig, pakuluan at ilagay ang beef powder. Takpan at hinaan ang apoy hanggang lumambot.
+> Ihalo ang liver spread, peanut butter, keso at sili. Lutuin sa mahinang apoy nang mga 5 minuto.
+> Ilagay ang breadcrumbs para lumapot. Timplahan ng asin at paminta.
+
+@ bulalo | Bulalo | Beef Shank and Bone Marrow Soup | Baka | 4 | https://panlasangpinoy.com/bulalo-stewed-beef-shank/
+d: Mainit na sabaw ng kenchi ng baka at utak ng buto, may mais, repolyo at pechay. Kilala sa Batangas.
+- baka_kenchi 900 | 1 kilong kenchi ng baka (may buto at utak)
+- repolyo 300 | 1/2 repolyo, hiniwalay ang dahon
+- pechay 300 | 1 tali ng pechay
+- mais 300 | 2 busal ng mais, hiniwa nang tig-3
+- paminta 12 | 2 kutsarang buong paminta
+- sibuyas_dahon 50 | 1/2 tasang dahon ng sibuyas, hiniwa
+- sibuyas 110 | 1 sibuyas
+- tubig 1000 | 4 na tasang tubig
+- patis 15 | patis, ayon sa panlasa
+> Pakuluan ang tubig. Ilagay ang kenchi, sibuyas at paminta.
+> Hinaan ang apoy nang mga 1 1/2 oras (o 30 minuto sa pressure cooker) hanggang lumambot.
+> Ilagay ang mais at hayaang kumulo nang 10 minuto.
+> Ilagay ang patis, repolyo, pechay at dahon ng sibuyas.
+> Ihain habang mainit kasama ng kanin.
+
+@ nilagang-baka | Nilagang Baka | Boiled Beef Soup | Baka | 6 | https://panlasangpinoy.com/nilagang-baka-recipe/
+d: Malinaw na sabaw ng baka na may saging na saba, patatas, repolyo at pechay.
+- baka_laman 900 | 1 kilong baka, hiniwa nang pa-kuwadrado
+- pechay 400 | 2 tali ng pechay
+- repolyo 700 | 1 repolyo
+- saging_saba 480 | 6 na saging na saba, hinati
+- patatas 600 | 4 na patatas, hiniwa sa apat
+- sibuyas 110 | 1 sibuyas, hinati
+- kintsay 160 | 4 na tangkay ng kintsay, hiniwa
+- pandan 0 | 1 star anise (hindi kailangan)
+- tubig 1920 | 4 na tasang sabaw ng baka at 4 na tasang tubig
+- pampalasa_cube 5 | 1/2 pirasong pampalasang cube
+- asin 5 | asin at paminta, ayon sa panlasa
+> Pakuluan ang tubig at sabaw.
+> Ilagay ang sibuyas, star anise at kintsay. Takpan at hayaang kumulo nang 20 minuto.
+> Alisin ang mga pampabango gamit ang salaan.
+> Ilagay ang baka at hayaang kumulo nang 60 hanggang 90 minuto hanggang lumambot. Dagdagan ng tubig kung kailangan.
+> Ilagay ang saging at patatas at lutuin nang 10 minuto.
+> Ilagay ang pechay at repolyo. Timplahan, patayin ang apoy, takpan at hayaan nang 2 hanggang 5 minuto bago ihain.
+
+@ nilagang-baka-may-kalabasa | Nilagang Baka na may Kalabasa | Boiled Beef Soup with Squash | Baka | 6 | https://panlasangpinoy.com/nilagang-baka-with-kalabasa-filipino-boiled-beef-soup/
+d: Nilagang baka na may kalabasa, Baguio beans at pechay. Mas matamis at mas makulay ang sabaw.
+- baka_laman 900 | 1 kilong paypay ng baka, hiniwa
+- kalabasa 600 | 1/2 kalabasa, hiniwa
+- pechay 300 | 1 tali ng pechay
+- baguio_beans 200 | 20 hanggang 30 pirasong Baguio beans
+- sibuyas 220 | 2 sibuyas, hiniwa
+- paminta 6 | 2 kutsaritang buong paminta
+- tubig 1440 | 3 tasang sabaw ng baka at 3 tasang tubig
+- pampalasa_cube 5 | 1/2 pirasong pampalasang cube
+- patis 45 | 3 kutsarang patis
+> Pakuluan ang tubig at sabaw ng baka.
+> Ilagay ang baka, sibuyas at paminta. Takpan at hinaan ang apoy nang 1 1/2 hanggang 2 oras. Dagdagan ng tubig kung kailangan.
+> Ilagay ang kalabasa at lutuin nang 5 minuto.
+> Ilagay ang Baguio beans at lutuin nang 3 minuto.
+> Ilagay ang pechay at patis. Lutuin nang 1 minuto.
+> Ihain habang mainit kasama ng kanin.
+
+@ kare-kare | Kare-Kare | Oxtail and Vegetables in Peanut Sauce | Baka | 6 | https://panlasangpinoy.com/kare-kare-recipe/
+d: Buntot ng baka at gulay sa malapot na sarsang mani. Kinakain kasama ng bagoong.
+- baka_buntot 1100 | 1 1/2 kilong buntot ng baka, hiniwa nang 2 pulgada
+- puso_saging 300 | 1 maliit na puso ng saging, hiniwa
+- pechay 300 | 1 tali ng pechay
+- sitaw 200 | 1 tali ng sitaw, hiniwa nang 2 pulgada
+- talong 400 | 4 na talong, hiniwa
+- mani 145 | 1 tasang giniling na mani
+- peanut_butter 130 | 1/2 tasang peanut butter
+- bagoong_alamang 60 | bagoong alamang sa tabi (mga 1/4 tasa ang nauubos)
+- tubig 1000 | 4 na tasang tubig
+- atsuete 5 | 1/2 tasang atsuete, ibinabad sa 1 tasang tubig
+- galapong 50 | 1/2 tasang tinostang giniling na bigas
+- bawang 10 | 1 kutsarang tinadtad na bawang
+- sibuyas 110 | 1 sibuyas, tinadtad
+- asin 3 | asin at paminta, ayon sa panlasa
+> Pakuluan ang tubig. Ilagay ang buntot ng baka at sibuyas. Hayaang kumulo hanggang lumambot.
+> Ihalo ang giniling na mani, peanut butter at sinalang tubig ng atsuete. Hayaang kumulo nang 5 hanggang 7 minuto.
+> Ilagay ang tinostang giniling na bigas at hayaang kumulo nang mga 5 minuto.
+> Igisa ang bawang, saka ang puso ng saging, talong at sitaw nang mga 5 minuto.
+> Ilipat ang gulay sa kaserola at timplahan ng asin at paminta.
+> Ihain habang mainit kasama ng bagoong sa tabi.
+
+@ kare-kareng-tuwalya | Kare-Kareng Tuwalya | Beef Tripe Kare-Kare | Baka | 4 | https://panlasangpinoy.com/kare-kare-recipe-beef-tripe/
+d: Pinalambot na tuwalya ng baka sa sarsang mani, may sitaw, talong at pechay.
+- tuwalya 900 | 1 kilong tuwalya ng baka, hiniwa
+- pampalasa_cube 10 | 1 pirasong pampalasang cube
+- pechay 250 | 1 tali ng maliit na pechay
+- sitaw 150 | 15 pirasong sitaw, hiniwa nang 2 pulgada
+- talong 150 | 1 talong, hiniwa
+- mani 220 | 1 1/2 tasang mani, giniling hanggang makinis
+- atsuete 5 | 1/2 tasang atsuete
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 25 | 5 butil ng bawang, tinadtad
+- harina_malagkit 12 | 1 1/2 kutsarang harina ng malagkit
+- tubig 1440 | 6 na tasang tubig
+- mantika 40 | 3 kutsarang mantika
+- bagoong_alamang 45 | bagoong alamang at paminta, ayon sa panlasa
+> Pakuluan ang tuwalya sa tubig nang 1 oras. Patuluin at itabi.
+> Ibabad ang atsuete sa mainit na tubig nang 2 minuto, saka salain.
+> Igisa ang sibuyas at bawang. Ilagay ang tuwalya at haluin sandali.
+> Ibuhos ang tubig ng atsuete, cube, giniling na mani at natitirang tubig. Hayaang kumulo nang 8 minuto.
+> Ihalo ang harina ng malagkit na tinunaw sa tubig para lumapot.
+> Ilagay ang sitaw at talong nang 5 minuto, saka ang pechay nang 1 minuto.
+> Budburan ng paminta at ihain kasama ng bagoong at kanin.
+
+@ mechadong-baka | Mechadong Baka | Beef Mechado | Baka | 6 | https://panlasangpinoy.com/filipino-pinoy-food-tomato-sauce-beef-mechado-recipe/
+d: Baka na pinalambot sa tomato sauce at toyo, may balat ng lemon at patatas.
+- baka_laman 900 | 1 kilong baka (chuck), hiniwa nang pa-kuwadrado
+- bawang 15 | 3 butil ng bawang, dinikdik
+- sibuyas 150 | 1 malaking sibuyas, hiniwa
+- tomato_sauce 225 | 1 maliit na lata ng tomato sauce
+- tubig 240 | 1 tasang tubig
+- mantika 40 | 3 kutsarang mantika
+- kalamansi 10 | 1 hiwa ng lemon na may balat
+- patatas 225 | 1 malaking patatas, hiniwa
+- toyo 60 | 1/4 tasang toyo
+- paminta 1 | 1/2 kutsaritang paminta
+- laurel 0.4 | 2 dahon ng laurel
+- asin 1 | asin, ayon sa panlasa
+> Initin ang mantika. Igisa ang bawang at sibuyas.
+> Ilagay ang baka at lutuin nang mga 3 minuto hanggang pumula.
+> Ibuhos ang tomato sauce at tubig. Hayaang kumulo hanggang lumambot. Dagdagan ng tubig kung kailangan.
+> Ilagay ang toyo, paminta, lemon, laurel at asin. Hayaang kumulo hanggang lumapot.
+> Ilagay ang patatas at lutuin hanggang lumambot.
+> Ihain habang mainit kasama ng kanin.
+
+@ bistek-tagalog | Bistek Tagalog | Filipino Beefsteak | Baka | 5 | https://panlasangpinoy.com/bistek-tagalog-beefsteak-recipe/
+d: Manipis na baka na ibinabad sa toyo at kalamansi, niluto at nilagyan ng sibuyas.
+- baka_laman 680 | 3/4 kilong baka (sirloin), hiniwa nang manipis
+- toyo 80 | 5 kutsarang toyo
+- kalamansi 30 | 4 na kalamansi o 1 lemon
+- paminta 1 | 1/2 kutsaritang paminta
+- bawang 15 | 3 butil ng bawang, tinadtad
+- sibuyas 330 | 3 sibuyas, hiniwa nang pabilog
+- mantika 55 | 4 na kutsarang mantika
+- tubig 240 | 1 tasang tubig
+- asin 0.5 | kaunting asin
+> Ibabad ang baka sa toyo, kalamansi at paminta.
+> Iprito ang kalahati ng sibuyas sa mantika hanggang lumambot. Itabi.
+> Patuluin ang baka at iprito sandali ang bawat gilid. Itabi.
+> Igisa ang bawang at natitirang sibuyas. Ibuhos ang pinagbabaran at tubig at pakuluan.
+> Ibalik ang baka at hayaang kumulo hanggang lumambot. Timplahan at lagyan ng piniritong sibuyas sa ibabaw.
+
+@ beef-pares | Beef Pares | Braised Beef with Garlic Rice and Broth | Baka | 6 | https://panlasangpinoy.com/filipino-food-how-to-cook-beef-pares-recipe/
+d: Matamis-alat na baka na may star anise, kapares ng sinangag at mainit na sabaw.
+- baka_laman 1130 | 1 1/4 kilong baka, hiniwa nang pa-kuwadrado
+- pampalasa_cube 10 | 1 pirasong pampalasang cube
+- pandan 0 | 2 star anise
+- asukal_pula 50 | 1/4 tasang asukal na pula
+- sibuyas_dahon 50 | 1/2 tasang tinadtad na dahon ng sibuyas
+- luya 30 | 2 hinlalaking luya, tinadtad
+- toyo 96 | 6 na kutsarang toyo
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 25 | 5 butil ng bawang, dinikdik
+- tubig 600 | 2 1/2 tasang tubig
+- mantika 40 | 3 kutsarang mantika
+- asin 1 | asin at paminta, ayon sa panlasa
+> Igisa ang sibuyas, bawang at luya sa mainit na mantika.
+> Ilagay ang baka at lutuin hanggang pumula nang bahagya.
+> Ibuhos ang toyo at tubig.
+> Ilagay ang cube at star anise. Lutuin sa pressure cooker nang 15 minuto, o pakuluan sa mahinang apoy hanggang lumambot.
+> Ihalo ang asukal na pula, timplahan, at hayaang kumulo nang 8 hanggang 10 minuto hanggang lumapot.
+> Budburan ng dahon ng sibuyas. Ihain kasama ng sinangag at mainit na sabaw.
+
+@ tapsilog | Tapsilog | Beef Tapa, Garlic Rice and Fried Egg | Kanin | 3 | https://panlasangpinoy.com/tapsilog-recipe/
+d: Tapa ng baka, sinangag at itlog. Paboritong almusal ng Pilipino.
+- baka_laman 450 | 1/2 kilong baka (sirloin), hiniwa nang manipis
+- itlog 150 | 3 itlog
+- mantika 55 | 6 na kutsarang mantika (bahagi lang ang naiiwan)
+- toyo 45 | 3 kutsarang toyo o liquid seasoning
+- bawang 55 | 11 butil ng bawang, dinikdik (6 sa tapa, 5 sa sinangag)
+- pinya 180 | 3/4 tasang katas ng pinya (binilang na parang pinya)
+- asukal_pula 24 | 2 kutsarang asukal na pula
+- paminta 0.5 | 1/4 kutsaritang puting paminta
+- kanin 800 | 5 tasang bahaw na kanin
+- asin 5 | 1 kutsaritang asin
+> Ibabad ang baka magdamag sa toyo, bawang, katas ng pinya, asukal at paminta.
+> Iprito ang bawang sa mantika hanggang pumula. Ilagay ang kanin, haluin at timplahan ng asin.
+> Pakuluan ang baka sa pinagbabaran at kaunting tubig hanggang matuyo, saka iprito hanggang pumula.
+> Iprito ang itlog. Lagyan ng kaunting tubig at takpan para maluto ang pula.
+> Ilagay sa plato ang tapa, sinangag at itlog. Ihain kasama ng suka.

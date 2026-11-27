@@ -1,0 +1,273 @@
+@ atchara | Atchara | Pickled Green Papaya | Gulay | 12 | https://panlasangpinoy.com/pickled-papaya-appetize-atsara-achara-atchara-recipe/
+d: Kinayod na hilaw na papaya na ibinabad sa matamis-asim na suka. Kasama ng inihaw at pinirito.
+- papaya_hilaw 1600 | 1.5 hanggang 2 kilong hilaw na papaya, kinayod nang pahaba
+- karot 120 | 2 karot, hiniwa nang manipis at pahaba
+- sibuyas 110 | 1 sibuyas, hiniwa nang manipis
+- bawang 50 | 10 butil ng bawang, hiniwa nang manipis
+- paminta 12 | 2 kutsarang buong paminta
+- bell_pepper 150 | 1 pulang bell pepper, hiniwa nang pahaba
+- luya 30 | 1 pirasong luya, hiniwa nang pahaba
+- asin 15 | 1/4 tasang asin pampatuyo sa papaya at 1 1/2 kutsaritang asin para sa sabaw
+- suka 480 | 2 tasang puting suka
+- asukal 270 | 1 1/3 tasang asukal
+- pasas 75 | 1/2 tasang pasas
+> Haluan ng asin ang papaya at ilagay sa ref nang magdamag.
+> Hugasan ang papaya at pigain sa malinis na tela para matanggal ang katas.
+> Paghaluin ang papaya, karot, bawang, luya, sibuyas, paminta, bell pepper at pasas.
+> Pakuluan ang suka. Ilagay ang asukal at asin, haluin hanggang matunaw, at palamigin.
+> Isilid ang gulay sa malinis na garapon, ibuhos ang sabaw, at takpan nang mahigpit.
+> Ilagay sa ref nang 5 araw hanggang 1 linggo bago kainin.
+
+@ ukoy-na-hipon | Ukoy na Hipon | Shrimp and Bean Sprout Fritters | Merienda | 4 | https://panlasangpinoy.com/ukoy-shrimp-fritters-recipe/
+d: Malutong na pritong hipon at togue sa masa. Isawsaw sa sukang may sili. (Walang nakasulat na dami ng hain sa pinagkunan, kaya 4 ang tantiya.)
+- hipon 150 | 1 tasang maliliit na hipon, nilinis
+- gawgaw 128 | 1 tasang gawgaw
+- harina 31 | 1/4 tasang harina
+- togue 155 | 1 1/2 tasang togue
+- asin 3 | 1/2 kutsaritang asin
+- paminta 1 | 1/2 kutsaritang paminta
+- itlog 50 | 1 itlog
+- baking_powder 1 | 1/4 kutsaritang baking powder
+- tubig 300 | 1 1/4 tasang tubig
+- mantika 60 | 2 tasang mantika pamprito (ang nasisipsip lang ang binilang)
+> Paghaluin ang gawgaw, harina, baking powder, itlog, tubig, asin at paminta hanggang walang buo-buo.
+> Ihalo nang dahan-dahan ang hipon at togue.
+> Painitin nang mabuti ang mantika sa kawali.
+> Maglagay ng 2 hanggang 3 kutsarang masa sa mantika.
+> Iprito ang bawat gilid hanggang pumula at lumutong.
+> Patuluin sa papel at ihain kasama ng sukang may sili.
+
+@ ukoy-na-dulong | Ukoy na Dulong | Silverfish Fritters | Merienda | 4 | https://panlasangpinoy.com/ukoy-dulong-recipe/
+d: Malutong na ukoy na may maliliit na isdang dulong at togue.
+- isda 113 | 115 gramong dulong
+- togue 210 | 2 tasang togue
+- mantika 50 | 1 1/2 tasang mantika pamprito (ang nasisipsip lang ang binilang)
+- gawgaw 64 | 1/2 tasang gawgaw
+- harina 62 | 1/2 tasang harina
+- baking_powder 2 | 1/2 kutsaritang baking powder
+- asin 3 | 1/2 kutsaritang asin
+- paminta 1 | 1/2 kutsaritang paminta
+- bawang 1 | 1/4 kutsaritang garlic powder
+- sibuyas 1 | 1/4 kutsaritang onion powder
+- itlog 50 | 1 itlog
+- tubig 240 | 1 tasang tubig
+> Paghaluin ang mga tuyong sangkap. Ilagay ang itlog at tubig at haluin.
+> Ihalo nang dahan-dahan ang dulong at togue.
+> Painitin ang mantika sa kawali.
+> Maglagay ng mga 1/2 tasang masa sa platito.
+> Idulas ito sa mainit na mantika at iprito hanggang pumula at lumutong ang dalawang gilid.
+> Patuluin sa papel.
+> Ihain agad kasama ng sukang may sili.
+
+@ kilawing-puso-ng-saging | Kilawing Puso ng Saging | Banana Blossom Salad in Coconut Milk | Gulay | 6 | https://panlasangpinoy.com/kilawin-puso-ng-saging-banana-blossoms/
+d: Malamig na ensalada ng puso ng saging na may kalamansi, luya, kamatis at gata.
+- puso_saging 900 | 3 katamtamang puso ng saging, tinanggal ang matigas na balat at hiniwa sa apat
+- gata 360 | 1 1/2 tasang gata
+- luya 45 | 3 hinlalaking luya, binalatan at hiniwa nang pahaba
+- sibuyas 220 | 2 pulang sibuyas, hiniwa nang manipis
+- bell_pepper 100 | 1 tasang pulang bell pepper, hiniwa nang pahaba
+- kamatis 500 | 5 hinog na kamatis, hiniwa
+- kalamansi 50 | katas ng 8 hanggang 10 kalamansi
+- suka 30 | 1/2 tasang suka pangmasahe (hinuhugasan din)
+- asin 5 | asin pampakulo at pangmasahe, at dagdag ayon sa panlasa
+- paminta 1 | paminta, ayon sa panlasa
+> Pakuluan ang puso ng saging sa tubig na may asin nang 5 hanggang 8 minuto hanggang lumambot nang kaunti.
+> Patuluin at palamigin. Tanggalin ang matigas na gitna at hiwain nang makapal na pahaba.
+> Masahihin sa suka at asin. Pigain, hugasan, at pigain ulit.
+> Ilagay ang katas ng kalamansi at paminta. Tikman at timplahan.
+> Ihalo ang kamatis, luya, bell pepper at sibuyas. Ibuhos ang gata at haluin.
+> Ilagay sa ref nang 1 oras. Haluin ulit at ihain nang malamig.
+
+@ crispy-na-talong | Crispy na Talong | Crispy Eggplant Fritters | Gulay | 4 | https://panlasangpinoy.com/fried-eggplant-crispy-fritters/
+d: Kinayod na talong na hinaluan ng itlog at harina, piniritong malutong. May sawsawang suka.
+- talong 450 | 5 talong, kinayod
+- itlog 100 | 2 itlog
+- sibuyas_dahon 60 | 1 tali ng dahon ng sibuyas, tinadtad
+- gawgaw 32 | 4 na kutsarang gawgaw
+- harina 62 | 8 kutsarang harina
+- baking_powder 2 | 1/2 kutsaritang baking powder
+- asin 4 | asin (ang karamihan ay hinuhugasan sa talong)
+- paminta 0.5 | 1/4 kutsaritang paminta
+- mantika 70 | 2 tasang mantika pamprito (ang nasisipsip lang ang binilang)
+- suka 60 | 1 tasang suka para sa sawsawan (ang nauubos lang ang binilang)
+- toyo 10 | 2 kutsaritang toyo para sa sawsawan
+- siling_labuyo 6 | 3 siling labuyo, tinadtad
+- bawang 15 | 3 butil ng bawang, tinadtad
+- asukal 4 | 1 kutsaritang asukal
+> Haluan ng 4 na kutsaritang asin ang talong at hayaan nang 10 minuto.
+> Hugasan para matanggal ang asin at pigain hanggang matuyo.
+> Paghaluin ang harina, gawgaw at baking powder.
+> Batihin ang itlog at ihalo sa talong, dahon ng sibuyas, paminta at harina.
+> Iprito ang tig-3 kutsarang masa sa maraming mantika hanggang lumutong at pumula. Patuluin.
+> Sawsawan: paghaluin ang suka, toyo, asukal, sili, sibuyas at bawang.
+
+@ kare-kareng-pata-ng-baboy | Kare-Kareng Pata ng Baboy | Pork Hock in Peanut Sauce | Baboy | 8 | https://panlasangpinoy.com/pata-kare-kare-recipe/
+d: Malambot na pata ng baboy sa sarsang mani, may pechay, sitaw at talong. Kasama ng bagoong. (Walang nakasulat na dami ng hain, kaya 8 ang tantiya.)
+- baboy_pata 1100 | 2 kilong pata ng baboy (laman lang ang binilang)
+- pampalasa_cube 10 | 1 pork cube
+- peanut_butter 190 | 3/4 tasang peanut butter
+- pechay 400 | 2 tali ng pechay
+- sitaw 150 | 12 pirasong sitaw, hiniwa nang 2 pulgada
+- talong 250 | 2 talong, hiniwa
+- atsuete 2 | 1/4 tasang buto ng atsuete
+- bawang 25 | 5 butil ng bawang, dinikdik
+- sibuyas 110 | 1 sibuyas, tinadtad
+- tubig 3300 | 3 1/2 litrong tubig
+- mantika 40 | 3 kutsarang mantika
+- gawgaw 12 | 1 1/2 kutsarang gawgaw
+- paminta 0.5 | 1/4 kutsaritang paminta
+- asin 3 | 1/2 kutsaritang asin
+- bagoong_alamang 120 | 1/2 tasang lutong bagoong alamang
+> Ibabad ang atsuete sa mainit na tubig. Salain at itabi ang pulang tubig.
+> Pakuluan ang pata nang 20 minuto. Itapon ang tubig.
+> Igisa ang bawang at sibuyas. Ilagay ang pata at haluin nang 2 minuto.
+> Ibuhos ang tubig. Takpan at hinaan ang apoy nang mga 1 oras hanggang lumambot.
+> Ilagay ang cube, peanut butter at tubig ng atsuete. Lutuin nang 5 hanggang 8 minuto.
+> Palaputin gamit ang gawgaw na tinunaw sa tubig. Timplahan ng asin at paminta.
+> Ilagay ang sitaw at talong, saka ang pechay. Ihain kasama ng bagoong.
+
+@ baboy-sa-tausi | Baboy sa Tausi | Pork with Salted Black Beans | Baboy | 4 | https://panlasangpinoy.com/pork-with-salted-black-beans/
+d: Hiniwang baboy na niluto sa tausi at oyster sauce. Malasa at may kaunting sarsa. (Walang nakasulat na dami ng hain, kaya 4 ang tantiya.)
+- baboy_laman 450 | 1/2 kilong laman ng baboy, hiniwa nang manipis
+- perehil 30 | 1/2 tasang perehil, tinadtad
+- tausi 45 | 1/4 tasang tausi, tinanggal ang sabaw
+- oyster_sauce 18 | 1 kutsarang oyster sauce
+- sibuyas 110 | 1 sibuyas, tinadtad
+- bawang 5 | 1 kutsaritang tinadtad na bawang
+- gawgaw 6 | 2 kutsaritang gawgaw na tinunaw sa 4 na kutsaritang tubig
+- tubig 180 | 3/4 tasang tubig
+- paminta 0.5 | paminta, ayon sa panlasa
+- mantika 40 | 3 kutsarang mantika
+> Painitin ang mantika sa kawali.
+> Igisa ang bawang at sibuyas hanggang lumambot.
+> Ilagay ang baboy at lutuin nang 1 minuto. Ilagay ang tausi, oyster sauce at perehil. Lutuin nang 3 minuto.
+> Ibuhos ang tubig. Takpan at hinaan ang apoy nang 15 hanggang 20 minuto. Dagdagan ng tubig kung kailangan.
+> Ilagay ang tinunaw na gawgaw at paminta. Haluin hanggang lumapot.
+> Ihain kasama ng kanin.
+
+@ ginisang-kangkong-at-baboy | Ginisang Kangkong at Baboy | Pork and Water Spinach Stir-Fry | Gulay | 2 | https://panlasangpinoy.com/pork-and-kangkong-guisado/
+d: Mabilis na gisang kangkong na may hiniwang baboy at toyo.
+- baboy_kasim 115 | 115 gramong baboy, hiniwa nang manipis
+- kangkong 250 | 1 tali ng kangkong, hiniwalay ang dahon at tinadtad ang tangkay
+- sibuyas 110 | 1 sibuyas, hiniwa
+- bawang 7 | 1 1/2 kutsaritang tinadtad na bawang
+- toyo 48 | 3 kutsarang toyo
+- tubig 150 | 1/2 hanggang 3/4 tasang sabaw ng baka o tubig
+- mantika 14 | 1 kutsarang mantika
+- paminta 0.5 | 1/4 kutsaritang paminta
+> Painitin ang mantika sa kawali.
+> Iprito ang baboy hanggang pumula at lumabas ang taba.
+> Ilagay ang bawang, saka ang sibuyas. Lutuin hanggang lumambot.
+> Ilagay ang tangkay ng kangkong at lutuin nang 2 minuto.
+> Ilagay ang toyo at paminta. Lutuin nang 2 minuto.
+> Ilagay ang dahon at takpan nang 1 minuto. Ibuhos ang sabaw, pakuluan nang 1 minuto, at ihain.
+
+@ humbang-bisaya | Humbang Bisaya | Visayan Braised Pork Belly | Baboy | 10 | https://panlasangpinoy.com/how-to-cook-humba-bisaya-version/
+d: Liempo na pinalambot sa toyo, suka at softdrinks, may tausi at pinatuyong bulaklak. Matamis-alat.
+- baboy_liempo 1800 | 2 kilong liempo, hiniwa nang pakuwadrado
+- pampalasa_cube 10 | 1 pork cube
+- asukal 75 | 3 tasang softdrinks na malinaw (asukal lang ang binilang)
+- tubig 890 | tubig ng softdrinks at 1 tasang tubig kung kailangan
+- puso_saging 57 | 60 gramong pinatuyong bulaklak (dried lily flower)
+- tausi 30 | 2 kutsarang tausi
+- suka 45 | 3 kutsarang suka
+- toyo 120 | 1/2 tasang toyo
+- sibuyas 110 | 1 sibuyas, tinadtad
+- asukal_pula 25 | 2 kutsarang asukal na pula
+- bawang 30 | 6 na butil ng bawang, dinikdik at tinadtad
+- paminta 2 | 1/2 kutsaritang dinurog na paminta
+- mantika 40 | 3 kutsarang mantika
+> Iprito ang liempo hanggang pumula at lumabas ang taba. Itabi.
+> Igisa ang bawang at sibuyas. Ibalik ang liempo, ilagay ang toyo, at lutuin nang 1 minuto.
+> Ilagay ang suka. Huwag haluin agad. Lutuin hanggang matuyo ang sabaw.
+> Ibuhos ang softdrinks, takpan at pakuluan. Ilagay ang paminta, hinaan ang apoy, at lutuin nang 35 minuto.
+> Ilagay ang bulaklak at tausi. Takpan at lutuin hanggang lumambot ang baboy. Dagdagan ng tubig kung matuyo.
+> Ilagay ang asukal na pula, lutuin nang 1 minuto, at ihain kasama ng mainit na kanin.
+
+@ balbacua | Balbacua | Visayan Beef Trotter Stew | Baka | 6 | https://panlasangpinoy.com/balbacua-recipe/
+d: Sabaw ng paa ng baka na pinalambot nang matagal, may tanglad, tausi at kaunting anghang. Galing sa Bisaya.
+- baka_kenchi 1000 | 2 kilong paa ng baka (laman at litid lang ang binilang)
+- pampalasa_cube 10 | 1 beef cube
+- tanglad 60 | 1 tali ng tanglad (puting bahagi), hiniwa nang 4 na pulgada
+- bell_pepper 120 | 1 bell pepper, hiniwa
+- tausi 45 | 3 kutsarang tausi
+- sibuyas_dahon 60 | 1 tali ng dahon ng sibuyas, hiniwa nang 2 pulgada
+- siling_haba 45 | 3 siling haba
+- paminta 2 | 1 kutsaritang paminta
+- tomato_sauce 225 | 1 maliit na lata ng tomato sauce
+- tubig 2400 | 10 tasang tubig
+- atsuete 5 | 2 kutsaritang atsuete powder
+- bawang 25 | 5 butil ng bawang, dinikdik
+- sibuyas 110 | 1 sibuyas, tinadtad
+- luya 60 | 2 pirasong luya, dinikdik
+- patis 20 | patis, ayon sa panlasa
+- mantika 40 | 3 kutsarang mantika
+> Iprito ang bawang, sibuyas at luya sa mainit na mantika hanggang lumambot. Itabi.
+> Pakuluan ang paa ng baka, tubig, paminta at tanglad. Hinaan ang apoy at lutuin nang mga 3 oras hanggang lumambot.
+> Alisin ang tanglad. Ilagay ang atsuete, ang piniritong bawang at sibuyas, tausi, tomato sauce at cube. Lutuin nang 30 minuto.
+> Ilagay ang siling haba, bell pepper at dahon ng sibuyas. Lutuin nang 10 minuto.
+> Timplahan ng patis at ihain nang mainit.
+
+@ ube-kalamay | Ube Kalamay | Purple Yam Sticky Rice Cake | Kakanin | 6 | https://panlasangpinoy.com/ube-kalamay-recipe/
+d: Malagkit at matamis na kalamay na may ube at gata, may latik sa ibabaw.
+- gata 960 | 4 na tasang gata
+- ube 120 | 3/4 tasang kinayod na ube
+- vanilla 10 | 2 kutsaritang ube flavoring
+- harina_malagkit 260 | 2 tasang harina ng malagkit
+- asukal 300 | 1 1/2 tasang asukal
+- niyog 60 | 1/2 tasang latik
+- mantika 28 | 2 kutsarang langis ng niyog
+> Haluin ang harina ng malagkit sa 2 tasang gata hanggang walang buo-buo.
+> Pakuluan ang natitirang 2 tasang gata.
+> Ilagay ang ube at lutuin sa katamtamang apoy nang mga 3 minuto.
+> Ihalo ang tinunaw na harina at haluin nang tuloy-tuloy.
+> Ilagay ang asukal nang paunti-unti. Lutuin hanggang lumapot nang husto.
+> Pahiran ng langis ang lalagyan. Isiksik ang kalamay at lagyan ng latik sa ibabaw.
+> Palamigin nang mga 1 oras bago ihain.
+
+@ leche-puto | Leche Puto | Steamed Cake with Custard Top | Kakanin | 6 | https://panlasangpinoy.com/leche-puto-recipe/
+d: Puto na may leche flan sa ibabaw. Malambot at matamis.
+- harina 94 | 3/4 tasang harina
+- baking_powder 10 | 2 1/2 kutsaritang baking powder
+- asukal 75 | 6 na kutsarang asukal
+- gatas_evap 180 | 3/4 tasang gatas
+- itlog 120 | 7 pula ng itlog
+- gatas_kondensada 397 | 1 lata ng condensed milk
+- vanilla 2 | 1/2 kutsaritang vanilla
+> Pakuluan ang tubig sa pasingawan.
+> Haluin ang pula ng itlog, condensed milk at vanilla hanggang pantay.
+> Punuin ng kalahati ang mga hulmahan. Pasingawan nang 25 minuto at palamigin.
+> Paghaluin ang harina, asukal at baking powder. Ilagay ang gatas at haluin hanggang makinis.
+> Ibuhos ang masa ng puto sa ibabaw ng leche flan.
+> Pasingawan nang 30 hanggang 35 minuto. Palamigin bago alisin sa hulmahan.
+
+@ puto-de-ube | Puto de Ube | Purple Yam Rice Cake | Kakanin | 12 | https://panlasangpinoy.com/puto-de-ube-recip/
+d: Pinasingawang puto na gawa sa giniling na bigas at ube. (Walang nakasulat na dami ng hain at gata sa pinagkunan, kaya tantiya ang 12 hain at 1/2 tasang gata.)
+- bigas 400 | 2 tasang bigas
+- tubig 360 | 1 1/2 tasang tubig
+- asukal 200 | 1 tasang asukal
+- ube 480 | 2 tasang nilagang ube, dinurog
+- gatas_evap 60 | 1/4 tasang evaporated milk
+- baking_powder 48 | 4 na kutsarang baking powder
+- mantikilya 57 | 1/4 tasang mantikilya
+- gata 120 | gata (mga 1/2 tasa)
+> Ibabad ang bigas nang magdamag at gilingin nang pino.
+> Pakuluan ang ube hanggang lumambot, balatan at durugin.
+> Ihalo ang ube sa giniling na bigas at salain para walang buo-buo. Ilagay ang asukal at mantikilya.
+> Ihalo ang gata at baking powder.
+> Punuin ng 2/3 ang mga hulmahan at pasingawan.
+> Lagyan ng keso o itlog na maalat sa ibabaw kung gusto. Tusukin ng palito para malamang luto na. Ihain kasama ng niyog.
+
+@ ube-halaya-may-keso | Ube Halaya na may Keso | Purple Yam Jam with Cheese | Panghimagas | 8 | https://panlasangpinoy.com/ube-halaya-with-cheese-recipe/
+d: Malapot na ube halaya na may gata at condensed milk, may keso sa ibabaw.
+- ube 450 | 1/2 kilong ube, kinayod
+- gatas_kondensada 397 | 1 lata ng condensed milk
+- gata 480 | 2 tasang gata
+- mantikilya 42 | 3 kutsarang mantikilya
+- vanilla 5 | 1 kutsaritang ube flavoring
+- keso 56 | 1/2 tasang kinayod na keso
+> Pakuluan ang gata sa kaldero.
+> Ilagay ang condensed milk at pakuluan ulit.
+> Ilagay ang ube at flavoring. Lutuin nang 30 minuto sa katamtamang apoy. Haluin nang madalas.
+> Ilagay ang mantikilya at lutuin nang 10 hanggang 12 minuto pa hanggang lumapot.
+> Ilagay sa lalagyan at budburan ng keso sa ibabaw.
